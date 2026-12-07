@@ -25,13 +25,22 @@ def get_dataset(path, tokenizer, max_size=1000000000):
             tokenizer.encode(s + "\n", add_special_tokens=False)
             for s in sample["steps"]
         ]
-        answer_tokenized = tokenizer.encode(
-            "### " + sample["answer"], add_special_tokens=False
-        ) + [tokenizer.eos_token_id]
+        answer = "### " + sample["answer"]
+        query_tokenized = []
+        if "query" in sample:
+            prefix = "### " + sample["query"]
+            if not answer.startswith(prefix + " "):
+                raise ValueError("answer must begin with the supplied query and a space")
+            query_tokenized = tokenizer.encode(prefix, add_special_tokens=False)
+            answer = answer[len(prefix):]
+        answer_tokenized = tokenizer.encode(answer, add_special_tokens=False) + [
+            tokenizer.eos_token_id
+        ]
 
         sample = {
             "question_tokenized": question_tokenized,
             "steps_tokenized": steps_tokenized,
+            "query_tokenized": query_tokenized,
             "answer_tokenized": answer_tokenized,
             "idx": sample["idx"],
         }
@@ -70,6 +79,7 @@ def get_dataset(path, tokenizer, max_size=1000000000):
         complete_tokenized
         == dataset[0]["question_tokenized"]
         + list(itertools.chain.from_iterable(dataset[0]["steps_tokenized"]))
+        + dataset[0]["query_tokenized"]
         + dataset[0]["answer_tokenized"]
     )
 
@@ -213,6 +223,7 @@ def get_question_latent_dataset(
             + ([] if no_special_marker else [start_id])
             + [latent_id] * k
             + ([] if no_special_marker else [end_id])
+            + sample["query_tokenized"]
         )
 
         return {
@@ -280,22 +291,15 @@ def get_cot_latent_dataset(
             + list(
                 itertools.chain.from_iterable(sample["steps_tokenized"][n_skip_steps:])
             )
-            + sample["answer_tokenized"]
         )
+        prefix_length = len(sample["question_tokenized"]) + n_latent_tokens + n_additional_tokens
+        labels = [-100] * prefix_length + tokens[prefix_length:]
+        tokens += sample["query_tokenized"] + sample["answer_tokenized"]
+        labels += [-100] * len(sample["query_tokenized"]) + sample["answer_tokenized"]
 
         return {
             "input_ids": tokens,
-            "labels": [-100]
-            * (
-                len(sample["question_tokenized"])
-                + n_latent_tokens
-                + n_additional_tokens
-            )
-            + tokens[
-                n_latent_tokens
-                + n_additional_tokens
-                + len(sample["question_tokenized"]) :
-            ],
+            "labels": labels,
             "attention_mask": [1] * len(tokens),
             "idx": sample["idx"],
             "position_ids": list(range(len(tokens))),

@@ -195,11 +195,9 @@ def main():
         print(parallel_model)
 
     # prepare the ground truth answer and cot for evaluation
-    question_val = [d["question"] for d in json.load(open(configs.val_path))]
-    answers_val = [
-        d["answer"].replace(",", "").strip() for d in json.load(open(configs.val_path))
-    ]
-    cot_val = ["\n".join(d["steps"]) for d in json.load(open(configs.val_path))]
+    with open(configs.val_path) as f:
+        validation = json.load(f)
+    case_names = sorted({row["case_type"] for row in validation if "case_type" in row})
 
     base_dataset_valid = get_dataset(
         configs.val_path, tokenizer, max_size=32 if configs.debug else 100000000
@@ -439,6 +437,8 @@ def main():
             torch.tensor(0, device=rank),
         )
 
+        case_counts = torch.zeros((len(case_names), 2), dtype=torch.long, device=rank)
+
         with torch.no_grad():
             parallel_model.module.eval()
             for idx, batch in enumerate(valid_gen_dataloader):
@@ -452,11 +452,13 @@ def main():
                 # https://github.com/huggingface/transformers/issues/32492
 
                 assert len(batch["input_ids"]) == 1
-                answer = answers_val[test_idx.cpu().item()]
-                answer_cot = cot_val[test_idx.cpu().item()]
-                question = question_val[test_idx.cpu().item()]
-
-                total += 1
+                row = validation[test_idx.item()]
+                answer = row["answer"]
+                answer_cot = "\n".join(row["steps"])
+                if "query" in row:
+                    answer = answer[len(row["query"]):].strip()
+                else:
+                    answer = answer.replace(",", "").strip()
 
                 # synced_gpus=True in FSDP mode, as we need to keep # forward pass the same on each device
                 outputs = parallel_model.module.generate(
@@ -466,7 +468,11 @@ def main():
                 )
 
                 text_output = tokenizer.decode(outputs[0], skip_special_tokens=True)
-                answer_output = text_output.split("#")[-1].replace(",", "").strip()
+                if "query" in row:
+                    generated = outputs[0, batch["input_ids"].shape[1]:]
+                    answer_output = tokenizer.decode(generated, skip_special_tokens=True).strip()
+                else:
+                    answer_output = text_output.split("#")[-1].replace(",", "").strip()
                 cot_output = (
                     ("\n".join(text_output.split("\n")[1:])).split("#")[0].strip()
                 )
@@ -479,12 +485,20 @@ def main():
                     print(f"Full output: '{tokenizer.decode(outputs[0])}'")
                     print(f"Extracted Output: '{answer_output}'")
 
-                cor += answer_output == answer
-                cor_cot += cot_output == answer_cot
+                # DistributedSampler pads its final shard with repeated examples.
+                if idx * world_size + rank < len(dataset_gen_val):
+                    correct = answer_output == answer
+                    total += 1
+                    cor += correct
+                    cor_cot += cot_output == answer_cot
+                    if "case_type" in row:
+                        counts = case_counts[case_names.index(row["case_type"])]
+                        counts[0] += correct
+                        counts[1] += 1
 
                 pbar.update(1)
                 pbar.set_description(
-                    f"Test accuracy: {round(float(cor.detach().float() / total.detach().float()), 2)}"
+                    f"Test accuracy: {round(float(cor.detach().float() / total.detach().float().clamp_min(1)), 2)}"
                 )
 
             pbar.close()
@@ -493,6 +507,15 @@ def main():
         dist.all_reduce(cor_cot, op=dist.ReduceOp.SUM)
         dist.all_reduce(cor, op=dist.ReduceOp.SUM)
         dist.all_reduce(total, op=dist.ReduceOp.SUM)
+
+        if case_names:
+            dist.all_reduce(case_counts, op=dist.ReduceOp.SUM)
+            if rank == 0:
+                for case, (hits, count) in zip(case_names, case_counts.tolist()):
+                    if count:
+                        print(f"{case}: {hits} / {count} = {hits/count:.4f}")
+                        if wandb_run:
+                            wandb_run.log({f"eval/acc_{case}": hits / count})
 
         cor_cot = cor_cot.item()
         cor = cor.item()

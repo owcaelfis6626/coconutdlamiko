@@ -43,6 +43,34 @@ For example, you can download and process the [GSM8K](https://arxiv.org/abs/2110
 bash preprocessing/gsm_icot.bash
 ```
 
+### Weighted paths with a delayed comparison
+
+Each directory under `data/weighted_paths/{b1,b2,b4}` contains 20,000 training
+graphs in `train.json` and 1,000 validation graphs in `val.json`. Regenerate
+all six files with `python preprocessing/weighted_paths.py`.
+
+Each `question` contains the starting point and shuffled directed edges. The
+two `steps` list the reachable (city, cost) pairs after one and two hops.
+The `answer` contains the complete comparison, for example
+`Compare (Gdańsk, 5) vs (Wrocław, 5) -> (Gdańsk, 5)`. The additional
+`query` field identifies the supplied prefix through the arrow. The loader
+inserts it after the thoughts and masks it in the training loss. At validation
+time the model receives the comparison and generates the selected pair.
+
+For a two-latent evaluation, use the Coconut settings in
+`args/prosqa_coconut.yaml` with `max_latent_stage: 2`, `c_thought: 1` and the
+train and validation paths for the chosen B. Evaluate at curriculum stage 2
+or later. Earlier training stages include the remaining written steps before
+the query. The standard Coconut decoder can still attend to the graph when it
+answers, so accuracy alone cannot establish retention in a single vector.
+
+The runner reports exact-match accuracy by `case_type`. The false option uses
+an unreachable city (`node_ctrl`), a reachable endpoint with an unused cost
+(`chg_ctrl`), another endpoint with the correct branch's total (`trap_fin`),
+or another endpoint with the correct branch's first cost plus that endpoint's
+second cost (`trap_mid`). B=1 contains the two controls. Each split balances
+case frequencies and the correct option's position within each case.
+
 ## Arguments
 
 The configuration of a run should be specified in a yaml file (an example can be found [here](args/gsm_coconut.yaml)).
