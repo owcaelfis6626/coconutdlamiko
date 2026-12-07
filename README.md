@@ -71,6 +71,33 @@ or another endpoint with the correct branch's first cost plus that endpoint's
 second cost (`trap_mid`). B=1 contains the two controls. Each split balances
 case frequencies and the correct option's position within each case.
 
+Set `binding: hadamard` in a Coconut configuration to apply a gated
+unbind/update/rebind operation to each continuous thought. A learned bipolar
+key unbinds the previous state. An MLP predicts a value increment from that
+read and the backbone proposal. The same key binds the increment back into
+the previous state. A scalar gate initialized to zero scales the correction to the
+original proposal. The `additive` control uses the same parameters with
+subtraction and addition for reading and writing.
+
+The [Pythia pilot](experiments/weighted_paths) tests a stricter readout. It
+encodes the graph, computes two continuous states, and starts a fresh decoder
+context containing the second state and the delayed query. It scores the LM
+head's A/B logits for the left/right pair. Both variants update the last
+transformer block and the binding module. Example invocation from the repo
+root for 7,200 training graphs and all 3,000 validation graphs:
+
+```bash
+python -m experiments.weighted_paths.pilot pythia-14m --train-per-b 2400 --output pythia-14m-results.json
+```
+
+The same command accepts `pythia-31m`. The JSON reports store correct and total
+counts by B and case type. The shuffled-state control rotates final vectors
+between examples in each validation batch while preserving queries and labels.
+With seed 42 and 7,200 training graphs, both 14M variants always selected the
+right option (1,500/3,000 correct). At 31M the additive and Hadamard variants
+scored 1,536 and 1,531 respectively. Shuffling states reduced each score by one
+correct answer.
+
 ## Arguments
 
 The configuration of a run should be specified in a yaml file (an example can be found [here](args/gsm_coconut.yaml)).

@@ -5,6 +5,7 @@ import torch
 import torch.nn as nn
 from torch.nn import CrossEntropyLoss
 from collections import namedtuple
+from binding import StateBinding
 from transformers.models.gpt2 import GPT2LMHeadModel
 
 Outputs = namedtuple("Outputs", ["loss", "inputs_embeds", "logits"])
@@ -20,6 +21,7 @@ class Coconut(nn.Module):
         start_latent_id,
         end_latent_id,
         eos_token_id,
+        binding=None,
     ):
 
         super(Coconut, self).__init__()
@@ -35,6 +37,10 @@ class Coconut(nn.Module):
             self.embedding = self.base_causallm.transformer.get_input_embeddings()
         else:
             self.embedding = self.base_causallm.get_input_embeddings()
+
+        self.binding = (
+            StateBinding(self.embedding.embedding_dim, binding) if binding else None
+        )
 
     def forward(self, input_ids, attention_mask, labels, position_ids, **kwargs):
 
@@ -140,14 +146,22 @@ class Coconut(nn.Module):
                 for batch_idx in range(inputs_embeds.shape[0])
             ]
 
-            # replace some of them with continuous thoughts
-            for idx_pair in filling_indices:
-                batch_idx, token_idx = idx_pair
-
-                # replace it with the preceding last hidden states
-                tensor_list[batch_idx][token_idx] = hidden_states[
-                    batch_idx, token_idx - 1 - hidden_states_offset, :
-                ]
+            if self.binding is None:
+                for batch_idx, token_idx in filling_indices:
+                    tensor_list[batch_idx][token_idx] = hidden_states[
+                        batch_idx, token_idx - 1 - hidden_states_offset, :
+                    ]
+            else:
+                rows, positions = zip(*filling_indices)
+                prior_pos = torch.tensor(positions, device=input_ids.device) - 1
+                rows = torch.tensor(rows, device=input_ids.device)
+                proposal = hidden_states[rows, prior_pos - hidden_states_offset]
+                previous = (
+                    inputs_embeds[rows, prior_pos] if pass_idx else torch.zeros_like(proposal)
+                )
+                updated = self.binding(previous, proposal)
+                for (batch_idx, token_idx), state in zip(filling_indices, updated):
+                    tensor_list[batch_idx][token_idx] = state
 
             # assemble the new inputs_embeds
             inputs_embeds = torch.stack(

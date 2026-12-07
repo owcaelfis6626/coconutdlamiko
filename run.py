@@ -161,7 +161,10 @@ def main():
         configs.coconut = False
 
     if configs.coconut:
-        model = Coconut(model, latent_id, start_id, end_id, tokenizer.eos_token_id)
+        model = Coconut(
+            model, latent_id, start_id, end_id, tokenizer.eos_token_id,
+            binding=getattr(configs, "binding", None),
+        )
 
     if configs.load_model_path != "None" and not loaded:
         print(model.load_state_dict(saved_weights, strict=False))
