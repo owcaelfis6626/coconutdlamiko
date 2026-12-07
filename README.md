@@ -52,7 +52,7 @@ all six files with `python preprocessing/weighted_paths.py`.
 Each `question` contains the starting point and shuffled directed edges. The
 two `steps` list the reachable (city, cost) pairs after one and two hops.
 The `answer` contains the complete comparison, for example
-`Compare (Gdańsk, 5) vs (Wrocław, 5) -> (Gdańsk, 5)`. The additional
+`Compare (Gdansk, 5) vs (Wroclaw, 5) -> (Gdansk, 5)`. The additional
 `query` field identifies the supplied prefix through the arrow. The loader
 inserts it after the thoughts and masks it in the training loss. At validation
 time the model receives the comparison and generates the selected pair.

@@ -23,12 +23,15 @@ class WeightedPathsTest(unittest.TestCase):
                 self.assertEqual(len(rows), size)
                 counts = Counter()
                 for row in rows:
+                    self.assertTrue(all(value.isascii() for value in (
+                        row["question"], *row["steps"], row["query"], row["answer"]
+                    )))
                     sentences = row["question"].removesuffix(".").split(". ")
-                    self.assertEqual(sentences[0], "Początek: Start")
+                    self.assertEqual(sentences[0], "Poczatek: Start")
                     edges = []
                     for sentence in sentences[1:]:
                         src, dst, weight = re.fullmatch(
-                            r"(\w+) -> (\w+) \(\+([0-7]) zł\)", sentence
+                            r"(\w+) -> (\w+) \(\+([0-7]) zl\)", sentence
                         ).groups()
                         edges.append((src, dst, int(weight)))
                     graph = tuple(sorted(edges))

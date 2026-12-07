@@ -6,9 +6,9 @@ from pathlib import Path
 
 
 CITIES = (
-    "Warszawa Kraków Gdańsk Wrocław Poznań Łódź Szczecin Lublin Białystok "
-    "Katowice Gdynia Radom Toruń Kielce Rzeszów Olsztyn Opole Elbląg Płock "
-    "Tarnów Kalisz Legnica Sopot Suwałki Siedlce Konin Leszno Zamość"
+    "Warszawa Krakow Gdansk Wroclaw Poznan Lodz Szczecin Lublin Bialystok "
+    "Katowice Gdynia Radom Torun Kielce Rzeszow Olsztyn Opole Elblag Plock "
+    "Tarnow Kalisz Legnica Sopot Suwalki Siedlce Konin Leszno Zamosc"
 ).split()
 CASES = ("node_ctrl", "chg_ctrl", "trap_fin", "trap_mid")
 
@@ -38,8 +38,8 @@ def example(rng, branches, case, true_first):
     edges = list(zip(["Start"] * branches, mids, first)) + list(zip(mids, ends, second))
     edges.extend((a, b, rng.randrange(8)) for a, b in zip(noise[::2], noise[1::2]))
     rng.shuffle(edges)
-    question = "Początek: Start. " + " ".join(
-        f"{src} -> {dst} (+{weight} zł)." for src, dst, weight in edges
+    question = "Poczatek: Start. " + " ".join(
+        f"{src} -> {dst} (+{weight} zl)." for src, dst, weight in edges
     )
     correct = pair(ends[0], totals[0])
     if case == "node_ctrl":
