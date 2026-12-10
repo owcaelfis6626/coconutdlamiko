@@ -1,0 +1,449 @@
+{
+  "train_steps": 2500,
+  "train_seed": 20261209,
+  "learned_rounds": 4,
+  "coefficients": [
+    [
+      1.0245918035507202,
+      1.0,
+      1.1580891609191895,
+      0.011097061447799206
+    ],
+    [
+      0.8878726959228516,
+      0.8385609984397888,
+      1.119058609008789,
+      0.04950552061200142
+    ],
+    [
+      0.9645776748657227,
+      0.9638335108757019,
+      1.0861847400665283,
+      0.04754839092493057
+    ],
+    [
+      1.1232177019119263,
+      1.050552487373352,
+      1.0,
+      0.04742587357759476
+    ]
+  ],
+  "runs": [
+    {
+      "seed": 200,
+      "mode": "pair",
+      "static_accepted": 217,
+      "static_count": 256,
+      "static_reads": 30048,
+      "metrics": {
+        "0": {
+          "paired_query": [
+            128,
+            128
+          ],
+          "certified_pairs": [
+            128,
+            128
+          ],
+          "paired_exact_state": [
+            128,
+            128
+          ],
+          "scored_key_reads": 0
+        },
+        "8": {
+          "paired_query": [
+            128,
+            128
+          ],
+          "certified_pairs": [
+            128,
+            128
+          ],
+          "paired_exact_state": [
+            128,
+            128
+          ],
+          "scored_key_reads": 283968
+        },
+        "32": {
+          "paired_query": [
+            127,
+            128
+          ],
+          "certified_pairs": [
+            127,
+            128
+          ],
+          "paired_exact_state": [
+            127,
+            128
+          ],
+          "scored_key_reads": 1113536
+        },
+        "128": {
+          "paired_query": [
+            126,
+            128
+          ],
+          "certified_pairs": [
+            126,
+            128
+          ],
+          "paired_exact_state": [
+            126,
+            128
+          ],
+          "scored_key_reads": 4446496
+        }
+      }
+    },
+    {
+      "seed": 200,
+      "mode": "hadamard",
+      "static_accepted": 216,
+      "static_count": 256,
+      "static_reads": 29888,
+      "metrics": {
+        "0": {
+          "paired_query": [
+            128,
+            128
+          ],
+          "certified_pairs": [
+            128,
+            128
+          ],
+          "paired_exact_state": [
+            128,
+            128
+          ],
+          "scored_key_reads": 0
+        },
+        "8": {
+          "paired_query": [
+            128,
+            128
+          ],
+          "certified_pairs": [
+            128,
+            128
+          ],
+          "paired_exact_state": [
+            128,
+            128
+          ],
+          "scored_key_reads": 287360
+        },
+        "32": {
+          "paired_query": [
+            125,
+            128
+          ],
+          "certified_pairs": [
+            125,
+            128
+          ],
+          "paired_exact_state": [
+            125,
+            128
+          ],
+          "scored_key_reads": 1114848
+        },
+        "128": {
+          "paired_query": [
+            121,
+            128
+          ],
+          "certified_pairs": [
+            121,
+            128
+          ],
+          "paired_exact_state": [
+            121,
+            128
+          ],
+          "scored_key_reads": 4350240
+        }
+      }
+    },
+    {
+      "seed": 201,
+      "mode": "pair",
+      "static_accepted": 234,
+      "static_count": 256,
+      "static_reads": 30400,
+      "metrics": {
+        "0": {
+          "paired_query": [
+            128,
+            128
+          ],
+          "certified_pairs": [
+            128,
+            128
+          ],
+          "paired_exact_state": [
+            128,
+            128
+          ],
+          "scored_key_reads": 0
+        },
+        "8": {
+          "paired_query": [
+            128,
+            128
+          ],
+          "certified_pairs": [
+            128,
+            128
+          ],
+          "paired_exact_state": [
+            128,
+            128
+          ],
+          "scored_key_reads": 270976
+        },
+        "32": {
+          "paired_query": [
+            127,
+            128
+          ],
+          "certified_pairs": [
+            127,
+            128
+          ],
+          "paired_exact_state": [
+            127,
+            128
+          ],
+          "scored_key_reads": 1120160
+        },
+        "128": {
+          "paired_query": [
+            125,
+            128
+          ],
+          "certified_pairs": [
+            125,
+            128
+          ],
+          "paired_exact_state": [
+            125,
+            128
+          ],
+          "scored_key_reads": 4490976
+        }
+      }
+    },
+    {
+      "seed": 201,
+      "mode": "hadamard",
+      "static_accepted": 222,
+      "static_count": 256,
+      "static_reads": 30048,
+      "metrics": {
+        "0": {
+          "paired_query": [
+            127,
+            128
+          ],
+          "certified_pairs": [
+            127,
+            128
+          ],
+          "paired_exact_state": [
+            127,
+            128
+          ],
+          "scored_key_reads": 0
+        },
+        "8": {
+          "paired_query": [
+            126,
+            128
+          ],
+          "certified_pairs": [
+            126,
+            128
+          ],
+          "paired_exact_state": [
+            126,
+            128
+          ],
+          "scored_key_reads": 288800
+        },
+        "32": {
+          "paired_query": [
+            124,
+            128
+          ],
+          "certified_pairs": [
+            124,
+            128
+          ],
+          "paired_exact_state": [
+            124,
+            128
+          ],
+          "scored_key_reads": 1129472
+        },
+        "128": {
+          "paired_query": [
+            120,
+            128
+          ],
+          "certified_pairs": [
+            120,
+            128
+          ],
+          "paired_exact_state": [
+            120,
+            128
+          ],
+          "scored_key_reads": 4442112
+        }
+      }
+    },
+    {
+      "seed": 202,
+      "mode": "pair",
+      "static_accepted": 217,
+      "static_count": 256,
+      "static_reads": 30144,
+      "metrics": {
+        "0": {
+          "paired_query": [
+            128,
+            128
+          ],
+          "certified_pairs": [
+            128,
+            128
+          ],
+          "paired_exact_state": [
+            128,
+            128
+          ],
+          "scored_key_reads": 0
+        },
+        "8": {
+          "paired_query": [
+            128,
+            128
+          ],
+          "certified_pairs": [
+            128,
+            128
+          ],
+          "paired_exact_state": [
+            128,
+            128
+          ],
+          "scored_key_reads": 286400
+        },
+        "32": {
+          "paired_query": [
+            127,
+            128
+          ],
+          "certified_pairs": [
+            127,
+            128
+          ],
+          "paired_exact_state": [
+            127,
+            128
+          ],
+          "scored_key_reads": 1131040
+        },
+        "128": {
+          "paired_query": [
+            120,
+            128
+          ],
+          "certified_pairs": [
+            120,
+            128
+          ],
+          "paired_exact_state": [
+            120,
+            128
+          ],
+          "scored_key_reads": 4448864
+        }
+      }
+    },
+    {
+      "seed": 202,
+      "mode": "hadamard",
+      "static_accepted": 227,
+      "static_count": 256,
+      "static_reads": 29664,
+      "metrics": {
+        "0": {
+          "paired_query": [
+            128,
+            128
+          ],
+          "certified_pairs": [
+            128,
+            128
+          ],
+          "paired_exact_state": [
+            128,
+            128
+          ],
+          "scored_key_reads": 0
+        },
+        "8": {
+          "paired_query": [
+            128,
+            128
+          ],
+          "certified_pairs": [
+            128,
+            128
+          ],
+          "paired_exact_state": [
+            128,
+            128
+          ],
+          "scored_key_reads": 277472
+        },
+        "32": {
+          "paired_query": [
+            126,
+            128
+          ],
+          "certified_pairs": [
+            126,
+            128
+          ],
+          "paired_exact_state": [
+            126,
+            128
+          ],
+          "scored_key_reads": 1133856
+        },
+        "128": {
+          "paired_query": [
+            121,
+            128
+          ],
+          "certified_pairs": [
+            121,
+            128
+          ],
+          "paired_exact_state": [
+            121,
+            128
+          ],
+          "scored_key_reads": 4383616
+        }
+      }
+    }
+  ],
+  "additional_rounds": 12,
+  "continuation": "restart"
+}

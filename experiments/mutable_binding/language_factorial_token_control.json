@@ -1,0 +1,150 @@
+{
+  "model": "EleutherAI/pythia-31m",
+  "revision": "e556ace21b489575e94e9d50b6dad2fcc7419679",
+  "epochs": 7,
+  "training_prompts": 27852,
+  "training_tokens_per_epoch": 382889,
+  "order_balanced": true,
+  "pointer": true,
+  "syntax_diverse": false,
+  "clause_diverse": false,
+  "training_seed": 20261210,
+  "operand_diverse": false,
+  "parser": {
+    "seen_forms": {
+      "total": 6964,
+      "exact": 6964,
+      "fields": [
+        6964,
+        6964,
+        6964
+      ],
+      "by_form": [
+        1741,
+        1741,
+        1741,
+        1741
+      ],
+      "out_of_domain": 0
+    },
+    "new_forms": {
+      "total": 3482,
+      "exact": 1974,
+      "fields": [
+        3482,
+        1974,
+        1974
+      ],
+      "by_form": [
+        1741,
+        233
+      ],
+      "out_of_domain": 0
+    }
+  },
+  "runs": [],
+  "factorial": {
+    "known_words_multiplier_first": {
+      "total": 1741,
+      "exact": 1741,
+      "fields": [
+        1741,
+        1741,
+        1741
+      ],
+      "by_form": [
+        1741
+      ],
+      "out_of_domain": 0,
+      "both_swapped_commands": [
+        160,
+        160
+      ]
+    },
+    "known_words_offset_first": {
+      "total": 1741,
+      "exact": 1237,
+      "fields": [
+        1741,
+        1237,
+        1237
+      ],
+      "by_form": [
+        1237
+      ],
+      "out_of_domain": 0,
+      "both_swapped_commands": [
+        70,
+        160
+      ]
+    },
+    "new_words_multiplier_first": {
+      "total": 1741,
+      "exact": 1741,
+      "fields": [
+        1741,
+        1741,
+        1741
+      ],
+      "by_form": [
+        1741
+      ],
+      "out_of_domain": 0,
+      "both_swapped_commands": [
+        160,
+        160
+      ]
+    },
+    "new_words_offset_first": {
+      "total": 1741,
+      "exact": 1519,
+      "fields": [
+        1741,
+        1519,
+        1519
+      ],
+      "by_form": [
+        1519
+      ],
+      "out_of_domain": 0,
+      "both_swapped_commands": [
+        116,
+        160
+      ]
+    },
+    "known_words_offset_first_inner_reversed": {
+      "total": 1741,
+      "exact": 233,
+      "fields": [
+        1741,
+        233,
+        233
+      ],
+      "by_form": [
+        233
+      ],
+      "out_of_domain": 0,
+      "both_swapped_commands": [
+        0,
+        160
+      ]
+    },
+    "new_words_offset_first_inner_reversed": {
+      "total": 1741,
+      "exact": 233,
+      "fields": [
+        1741,
+        233,
+        233
+      ],
+      "by_form": [
+        233
+      ],
+      "out_of_domain": 0,
+      "both_swapped_commands": [
+        0,
+        160
+      ]
+    }
+  }
+}

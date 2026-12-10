@@ -1,0 +1,131 @@
+{
+  "model": "EleutherAI/pythia-31m",
+  "revision": "e556ace21b489575e94e9d50b6dad2fcc7419679",
+  "seed": 20261214,
+  "training": "mixed",
+  "epochs": 5,
+  "training_prompts": 27852,
+  "parser": {
+    "joined": {
+      "total": 5223,
+      "exact": 5169,
+      "fields": [
+        5169,
+        5223,
+        5223
+      ],
+      "by_form": [
+        1741,
+        1741,
+        1687
+      ],
+      "fields_by_form": [
+        [
+          1741,
+          1741,
+          1741
+        ],
+        [
+          1741,
+          1741,
+          1741
+        ],
+        [
+          1687,
+          1741,
+          1741
+        ]
+      ],
+      "out_of_domain": 0
+    },
+    "split": {
+      "total": 5223,
+      "exact": 5169,
+      "fields": [
+        5169,
+        5223,
+        5223
+      ],
+      "by_form": [
+        1741,
+        1741,
+        1687
+      ],
+      "fields_by_form": [
+        [
+          1741,
+          1741,
+          1741
+        ],
+        [
+          1741,
+          1741,
+          1741
+        ],
+        [
+          1687,
+          1741,
+          1741
+        ]
+      ],
+      "out_of_domain": 0
+    },
+    "challenge": {
+      "total": 10446,
+      "exact": 8705,
+      "fields": [
+        10446,
+        8705,
+        8705
+      ],
+      "by_form": [
+        1741,
+        1738,
+        1741,
+        233,
+        1512,
+        1740
+      ],
+      "fields_by_form": [
+        [
+          1741,
+          1741,
+          1741
+        ],
+        [
+          1741,
+          1738,
+          1738
+        ],
+        [
+          1741,
+          1741,
+          1741
+        ],
+        [
+          1741,
+          233,
+          233
+        ],
+        [
+          1741,
+          1512,
+          1512
+        ],
+        [
+          1741,
+          1740,
+          1740
+        ]
+      ],
+      "out_of_domain": 0
+    }
+  },
+  "runs": [],
+  "training_tokens_per_epoch": 467563,
+  "paired_boundary": {
+    "total": 5223,
+    "both_correct": 5169,
+    "same_prediction": 5191
+  }
+}

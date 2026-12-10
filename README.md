@@ -4,6 +4,25 @@ The code base is the official implementation of [Training Large Language Models 
 
 ![coconut](assets/coconut.png)
 
+## Single-vector memory experiments
+
+This fork studies how a recurrent model can keep several key–value pairs
+in one vector, update them, and answer a query revealed after the updates.
+
+- **Weighted graph benchmark.** The 63,000 examples include balanced distractors
+  and a delayed query. With explicit city keys and the same frozen Pythia
+  weight encoder, Hadamard binding reached 93.1% versus 78.0% for the additive
+  control at width 512. The 500 endpoint-swap pairs separated the variants
+  more strongly. [Data](data/weighted_paths) · [Results and setup](#city-key-binding-with-a-frozen-pythia-encoder)
+- **Decodable but Not Locally Writable.** The analysis separates the
+  dimension needed to encode a state from the dimension needed to implement
+  exact local affine updates. At width 128, an audited decoder completed
+  371 of 384 paired histories after 128 writes. [Proof and reproduction](experiments/mutable_binding/README.md) · [Figure](experiments/mutable_binding/static-vs-mutable.pdf)
+- **Language-to-memory interface.** On commands with two named registers,
+  the long-horizon result depended mainly on choosing the intended address.
+  The vector and exact-register controls reached the same score when given
+  the same Pythia predictions. [Protocol](experiments/mutable_binding/README.md#selecting-an-address-among-two-names) · [Counts](experiments/mutable_binding/addressing_raw.json)
+
 ## Getting Started
 Clone repo:
 ```
@@ -97,6 +116,96 @@ With seed 42 and 7,200 training graphs, both 14M variants always selected the
 right option (1,500/3,000 correct). At 31M the additive and Hadamard variants
 scored 1,536 and 1,531 respectively. Shuffling states reduced each score by one
 correct answer.
+
+#### Pythia fine-tuning with supervision at each hop
+
+The supervised run updates Pythia and a shared city-cost readout. It reads
+the raw ASCII graph with the Pythia tokenizer and feeds the first continuous
+state back into Pythia to compute the second. Both states are trained to
+predict the cost or absence of every city at their corresponding hop. Only
+the second state and two parsed candidates reach the final comparison. The
+parser supplies labels and candidate IDs to the readout.
+
+Run the matched additive and Hadamard variants on 24,000 training graphs and
+all 3,000 validation graphs:
+
+```bash
+python -m experiments.weighted_paths.supervised --train-per-b 8000 --epochs 4 --output supervised.json
+```
+
+The report shows results by branch count and trap type after each epoch.
+It also records exact frontier recovery, accuracy on reachable pairs, choices
+from shuffled states, and accuracy on paired versions of each `trap_fin`
+graph with the endpoint labels exchanged and the query held fixed.
+
+#### Single-vector solver
+
+Run the CPU solver from the repository root with NumPy installed. It takes
+the same ASCII graph format as the dataset. With the query argument omitted,
+it computes the two-hop state before reading one comparison from stdin.
+
+```bash
+python -m experiments.weighted_paths.solver solve experiments/weighted_paths/example.txt 'Compare (Wroclaw, 5) vs (Gdansk, 5) ->'
+python -m experiments.weighted_paths.solver evaluate
+```
+
+The example prints `(Gdansk, 5)`. The solver exits with status 1 when the
+vector gives no unique match. It accepts integer weights from 0 to 7, with
+two-hop totals from 0 to 14. The default 1,024-coordinate state occupies
+4 KiB in float32. During each hop it reads source costs from that vector and
+writes the next frontier as a superposition. The answer is read from the
+final vector with the candidate city keys. The graph parser is explicit, the
+bipolar codes are fixed, and the 64 cost transitions are fitted from training
+traces. This is a task-specific solver with a learned transition table.
+The Pythia pilot above evaluates adaptation of a language model separately.
+
+Regenerate the bundled transition table from the training split with
+`python -m experiments.weighted_paths.solver fit experiments/weighted_paths/transition.json`.
+Evaluation reports counts by branch count and trap type. The shuffled
+control assigns each query the next example's final state. The counterfactual
+control swaps the two endpoint labels on each `trap_fin` graph, holds the
+query fixed, and requires both answers to be correct.
+
+| Mode | B=1 | B=2 | B=4 | Shuffled state | Counterfactual pairs |
+|---|---:|---:|---:|---:|---:|
+| Hadamard | 1,000/1,000 | 1,000/1,000 | 1,000/1,000 | 1,446/3,000 | 500/500 |
+| Additive | 1,000/1,000 | 708/1,000 | 696/1,000 | 1,544/3,000 | 0/500 |
+
+#### City-key binding with a frozen Pythia encoder
+
+The hybrid experiment encodes each edge sentence with Pythia-31M and fits a
+small head to predict its weight from the frozen hidden state. An explicit
+graph parser supplies only source and target IDs to the recurrent evaluator.
+Each hop reads source costs from a single vector, applies the transition
+table fitted from training traces, and writes the next frontier. The final
+comparison receives only the vector and the candidate pairs. Additive and
+Hadamard memory use the same predicted weights, transition table, codebooks
+and dimensions. The two forms of binding are keyed by city. At each hop the
+entire frontier advances.
+
+```bash
+python -m experiments.weighted_paths.keyed_pythia --output keyed.json
+```
+
+All weights for 156 ordered city pairs were withheld from edge-head
+training. The head reached a mean of 92.4% on instances of those routes in
+validation. The graph evaluator uses the full set of 3,000 validation graphs
+with 500 endpoint-swap pairs. The same validation graphs and codebooks are used across runs. The three seeds
+vary head training and the assignment used in the shuffled-state control.
+
+| State width | Additive accuracy | Hadamard accuracy | Additive swap pairs | Hadamard swap pairs |
+|---:|---:|---:|---:|---:|
+| 128 | 76.9% | 91.8% | 13.4% | 85.2% |
+| 256 | 78.2% | 92.0% | 6.5% | 85.9% |
+| 512 | 78.0% | 93.1% | 1.1% | 87.5% |
+
+The table shows means over the three head-training seeds. A write-only
+control constructs exact final frontiers from validation labels and swaps
+the two city–cost associations before encoding them. All 500 pairs collide
+under addition of independent key and value codes at each width. None
+collide under Hadamard binding. This experiment isolates the representation
+under explicit routing and a fitted transition table. The separate
+supervised Pythia experiment measures end-to-end adaptation from graph text.
 
 ## Arguments
 

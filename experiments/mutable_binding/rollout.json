@@ -1,0 +1,7206 @@
+{
+  "width": 128,
+  "alphabet": 17,
+  "runs": [
+    {
+      "seed": 100,
+      "slots": 8,
+      "mode": "hadamard",
+      "temperature": 0.0,
+      "metrics": {
+        "0": {
+          "per_key": [
+            2024,
+            2048
+          ],
+          "exact_state": [
+            232,
+            256
+          ],
+          "paired_query": [
+            124,
+            128
+          ],
+          "paired_query_and_preservation": [
+            108,
+            128
+          ],
+          "side_effect_rate": [
+            16,
+            768
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            1978,
+            2048
+          ],
+          "exact_state": [
+            202,
+            256
+          ],
+          "paired_query": [
+            122,
+            128
+          ],
+          "paired_query_and_preservation": [
+            90,
+            128
+          ],
+          "side_effect_rate": [
+            48,
+            768
+          ],
+          "drift_per_coordinate": 0.4359130859375
+        },
+        "32": {
+          "per_key": [
+            1844,
+            2048
+          ],
+          "exact_state": [
+            141,
+            256
+          ],
+          "paired_query": [
+            106,
+            128
+          ],
+          "paired_query_and_preservation": [
+            48,
+            128
+          ],
+          "side_effect_rate": [
+            128,
+            768
+          ],
+          "drift_per_coordinate": 2.16943359375
+        },
+        "128": {
+          "per_key": [
+            1002,
+            2048
+          ],
+          "exact_state": [
+            24,
+            256
+          ],
+          "paired_query": [
+            33,
+            128
+          ],
+          "paired_query_and_preservation": [
+            1,
+            128
+          ],
+          "side_effect_rate": [
+            557,
+            768
+          ],
+          "drift_per_coordinate": 11.916015625
+        }
+      }
+    },
+    {
+      "seed": 100,
+      "slots": 8,
+      "mode": "hadamard",
+      "temperature": 0.06,
+      "metrics": {
+        "0": {
+          "per_key": [
+            2024,
+            2048
+          ],
+          "exact_state": [
+            232,
+            256
+          ],
+          "paired_query": [
+            124,
+            128
+          ],
+          "paired_query_and_preservation": [
+            108,
+            128
+          ],
+          "side_effect_rate": [
+            16,
+            768
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            1990,
+            2048
+          ],
+          "exact_state": [
+            204,
+            256
+          ],
+          "paired_query": [
+            124,
+            128
+          ],
+          "paired_query_and_preservation": [
+            89,
+            128
+          ],
+          "side_effect_rate": [
+            42,
+            768
+          ],
+          "drift_per_coordinate": 0.3364480137825012
+        },
+        "32": {
+          "per_key": [
+            1830,
+            2048
+          ],
+          "exact_state": [
+            120,
+            256
+          ],
+          "paired_query": [
+            107,
+            128
+          ],
+          "paired_query_and_preservation": [
+            38,
+            128
+          ],
+          "side_effect_rate": [
+            138,
+            768
+          ],
+          "drift_per_coordinate": 1.7696759700775146
+        },
+        "128": {
+          "per_key": [
+            925,
+            2048
+          ],
+          "exact_state": [
+            2,
+            256
+          ],
+          "paired_query": [
+            26,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            578,
+            768
+          ],
+          "drift_per_coordinate": 10.526589393615723
+        }
+      }
+    },
+    {
+      "seed": 100,
+      "slots": 8,
+      "mode": "hadamard",
+      "temperature": 0.12,
+      "metrics": {
+        "0": {
+          "per_key": [
+            2024,
+            2048
+          ],
+          "exact_state": [
+            232,
+            256
+          ],
+          "paired_query": [
+            124,
+            128
+          ],
+          "paired_query_and_preservation": [
+            108,
+            128
+          ],
+          "side_effect_rate": [
+            16,
+            768
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            1965,
+            2048
+          ],
+          "exact_state": [
+            182,
+            256
+          ],
+          "paired_query": [
+            121,
+            128
+          ],
+          "paired_query_and_preservation": [
+            76,
+            128
+          ],
+          "side_effect_rate": [
+            51,
+            768
+          ],
+          "drift_per_coordinate": 0.5263099670410156
+        },
+        "32": {
+          "per_key": [
+            1683,
+            2048
+          ],
+          "exact_state": [
+            53,
+            256
+          ],
+          "paired_query": [
+            99,
+            128
+          ],
+          "paired_query_and_preservation": [
+            20,
+            128
+          ],
+          "side_effect_rate": [
+            194,
+            768
+          ],
+          "drift_per_coordinate": 2.551514148712158
+        },
+        "128": {
+          "per_key": [
+            626,
+            2048
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            16,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            623,
+            768
+          ],
+          "drift_per_coordinate": 9.106512069702148
+        }
+      }
+    },
+    {
+      "seed": 100,
+      "slots": 8,
+      "mode": "hadamard",
+      "temperature": 0.24,
+      "metrics": {
+        "0": {
+          "per_key": [
+            2024,
+            2048
+          ],
+          "exact_state": [
+            232,
+            256
+          ],
+          "paired_query": [
+            124,
+            128
+          ],
+          "paired_query_and_preservation": [
+            108,
+            128
+          ],
+          "side_effect_rate": [
+            16,
+            768
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            1661,
+            2048
+          ],
+          "exact_state": [
+            25,
+            256
+          ],
+          "paired_query": [
+            97,
+            128
+          ],
+          "paired_query_and_preservation": [
+            8,
+            128
+          ],
+          "side_effect_rate": [
+            144,
+            768
+          ],
+          "drift_per_coordinate": 2.429608106613159
+        },
+        "32": {
+          "per_key": [
+            526,
+            2048
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            16,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            338,
+            768
+          ],
+          "drift_per_coordinate": 7.075228691101074
+        },
+        "128": {
+          "per_key": [
+            120,
+            2048
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            1,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            352,
+            768
+          ],
+          "drift_per_coordinate": 7.689765930175781
+        }
+      }
+    },
+    {
+      "seed": 100,
+      "slots": 8,
+      "mode": "pair",
+      "temperature": 0.0,
+      "metrics": {
+        "0": {
+          "per_key": [
+            2009,
+            2048
+          ],
+          "exact_state": [
+            218,
+            256
+          ],
+          "paired_query": [
+            127,
+            128
+          ],
+          "paired_query_and_preservation": [
+            99,
+            128
+          ],
+          "side_effect_rate": [
+            25,
+            768
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            1944,
+            2048
+          ],
+          "exact_state": [
+            187,
+            256
+          ],
+          "paired_query": [
+            108,
+            128
+          ],
+          "paired_query_and_preservation": [
+            75,
+            128
+          ],
+          "side_effect_rate": [
+            59,
+            768
+          ],
+          "drift_per_coordinate": 0.8031005859375
+        },
+        "32": {
+          "per_key": [
+            1782,
+            2048
+          ],
+          "exact_state": [
+            125,
+            256
+          ],
+          "paired_query": [
+            102,
+            128
+          ],
+          "paired_query_and_preservation": [
+            37,
+            128
+          ],
+          "side_effect_rate": [
+            168,
+            768
+          ],
+          "drift_per_coordinate": 2.676025390625
+        },
+        "128": {
+          "per_key": [
+            870,
+            2048
+          ],
+          "exact_state": [
+            23,
+            256
+          ],
+          "paired_query": [
+            23,
+            128
+          ],
+          "paired_query_and_preservation": [
+            1,
+            128
+          ],
+          "side_effect_rate": [
+            591,
+            768
+          ],
+          "drift_per_coordinate": 13.880859375
+        }
+      }
+    },
+    {
+      "seed": 100,
+      "slots": 8,
+      "mode": "pair",
+      "temperature": 0.06,
+      "metrics": {
+        "0": {
+          "per_key": [
+            2009,
+            2048
+          ],
+          "exact_state": [
+            218,
+            256
+          ],
+          "paired_query": [
+            127,
+            128
+          ],
+          "paired_query_and_preservation": [
+            99,
+            128
+          ],
+          "side_effect_rate": [
+            25,
+            768
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            1955,
+            2048
+          ],
+          "exact_state": [
+            181,
+            256
+          ],
+          "paired_query": [
+            114,
+            128
+          ],
+          "paired_query_and_preservation": [
+            70,
+            128
+          ],
+          "side_effect_rate": [
+            54,
+            768
+          ],
+          "drift_per_coordinate": 0.5578694343566895
+        },
+        "32": {
+          "per_key": [
+            1780,
+            2048
+          ],
+          "exact_state": [
+            102,
+            256
+          ],
+          "paired_query": [
+            97,
+            128
+          ],
+          "paired_query_and_preservation": [
+            28,
+            128
+          ],
+          "side_effect_rate": [
+            168,
+            768
+          ],
+          "drift_per_coordinate": 2.3030428886413574
+        },
+        "128": {
+          "per_key": [
+            889,
+            2048
+          ],
+          "exact_state": [
+            6,
+            256
+          ],
+          "paired_query": [
+            29,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            596,
+            768
+          ],
+          "drift_per_coordinate": 10.905059814453125
+        }
+      }
+    },
+    {
+      "seed": 100,
+      "slots": 8,
+      "mode": "pair",
+      "temperature": 0.12,
+      "metrics": {
+        "0": {
+          "per_key": [
+            2009,
+            2048
+          ],
+          "exact_state": [
+            218,
+            256
+          ],
+          "paired_query": [
+            127,
+            128
+          ],
+          "paired_query_and_preservation": [
+            99,
+            128
+          ],
+          "side_effect_rate": [
+            25,
+            768
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            1944,
+            2048
+          ],
+          "exact_state": [
+            166,
+            256
+          ],
+          "paired_query": [
+            113,
+            128
+          ],
+          "paired_query_and_preservation": [
+            70,
+            128
+          ],
+          "side_effect_rate": [
+            50,
+            768
+          ],
+          "drift_per_coordinate": 0.7784972786903381
+        },
+        "32": {
+          "per_key": [
+            1618,
+            2048
+          ],
+          "exact_state": [
+            39,
+            256
+          ],
+          "paired_query": [
+            81,
+            128
+          ],
+          "paired_query_and_preservation": [
+            9,
+            128
+          ],
+          "side_effect_rate": [
+            222,
+            768
+          ],
+          "drift_per_coordinate": 2.9915213584899902
+        },
+        "128": {
+          "per_key": [
+            590,
+            2048
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            16,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            646,
+            768
+          ],
+          "drift_per_coordinate": 9.50648307800293
+        }
+      }
+    },
+    {
+      "seed": 100,
+      "slots": 8,
+      "mode": "pair",
+      "temperature": 0.24,
+      "metrics": {
+        "0": {
+          "per_key": [
+            2009,
+            2048
+          ],
+          "exact_state": [
+            218,
+            256
+          ],
+          "paired_query": [
+            127,
+            128
+          ],
+          "paired_query_and_preservation": [
+            99,
+            128
+          ],
+          "side_effect_rate": [
+            25,
+            768
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            1650,
+            2048
+          ],
+          "exact_state": [
+            25,
+            256
+          ],
+          "paired_query": [
+            94,
+            128
+          ],
+          "paired_query_and_preservation": [
+            10,
+            128
+          ],
+          "side_effect_rate": [
+            129,
+            768
+          ],
+          "drift_per_coordinate": 2.6086511611938477
+        },
+        "32": {
+          "per_key": [
+            486,
+            2048
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            20,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            321,
+            768
+          ],
+          "drift_per_coordinate": 7.0598859786987305
+        },
+        "128": {
+          "per_key": [
+            134,
+            2048
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            1,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            330,
+            768
+          ],
+          "drift_per_coordinate": 7.889688491821289
+        }
+      }
+    },
+    {
+      "seed": 100,
+      "slots": 16,
+      "mode": "hadamard",
+      "temperature": 0.0,
+      "metrics": {
+        "0": {
+          "per_key": [
+            3467,
+            4096
+          ],
+          "exact_state": [
+            14,
+            256
+          ],
+          "paired_query": [
+            92,
+            128
+          ],
+          "paired_query_and_preservation": [
+            4,
+            128
+          ],
+          "side_effect_rate": [
+            250,
+            1792
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            2947,
+            4096
+          ],
+          "exact_state": [
+            2,
+            256
+          ],
+          "paired_query": [
+            59,
+            128
+          ],
+          "paired_query_and_preservation": [
+            1,
+            128
+          ],
+          "side_effect_rate": [
+            551,
+            1792
+          ],
+          "drift_per_coordinate": 4.954833984375
+        },
+        "32": {
+          "per_key": [
+            1609,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            24,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1325,
+            1792
+          ],
+          "drift_per_coordinate": 19.9542236328125
+        },
+        "128": {
+          "per_key": [
+            267,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            1,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1688,
+            1792
+          ],
+          "drift_per_coordinate": 40.5657958984375
+        }
+      }
+    },
+    {
+      "seed": 100,
+      "slots": 16,
+      "mode": "hadamard",
+      "temperature": 0.06,
+      "metrics": {
+        "0": {
+          "per_key": [
+            3467,
+            4096
+          ],
+          "exact_state": [
+            14,
+            256
+          ],
+          "paired_query": [
+            92,
+            128
+          ],
+          "paired_query_and_preservation": [
+            4,
+            128
+          ],
+          "side_effect_rate": [
+            250,
+            1792
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            3041,
+            4096
+          ],
+          "exact_state": [
+            2,
+            256
+          ],
+          "paired_query": [
+            69,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            457,
+            1792
+          ],
+          "drift_per_coordinate": 3.779348373413086
+        },
+        "32": {
+          "per_key": [
+            1855,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            29,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1165,
+            1792
+          ],
+          "drift_per_coordinate": 14.530834197998047
+        },
+        "128": {
+          "per_key": [
+            301,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            0,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1689,
+            1792
+          ],
+          "drift_per_coordinate": 30.228771209716797
+        }
+      }
+    },
+    {
+      "seed": 100,
+      "slots": 16,
+      "mode": "hadamard",
+      "temperature": 0.12,
+      "metrics": {
+        "0": {
+          "per_key": [
+            3467,
+            4096
+          ],
+          "exact_state": [
+            14,
+            256
+          ],
+          "paired_query": [
+            92,
+            128
+          ],
+          "paired_query_and_preservation": [
+            4,
+            128
+          ],
+          "side_effect_rate": [
+            250,
+            1792
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            3067,
+            4096
+          ],
+          "exact_state": [
+            1,
+            256
+          ],
+          "paired_query": [
+            69,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            424,
+            1792
+          ],
+          "drift_per_coordinate": 3.3786330223083496
+        },
+        "32": {
+          "per_key": [
+            2005,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            38,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            968,
+            1792
+          ],
+          "drift_per_coordinate": 11.40371322631836
+        },
+        "128": {
+          "per_key": [
+            329,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            2,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1624,
+            1792
+          ],
+          "drift_per_coordinate": 17.922657012939453
+        }
+      }
+    },
+    {
+      "seed": 100,
+      "slots": 16,
+      "mode": "hadamard",
+      "temperature": 0.24,
+      "metrics": {
+        "0": {
+          "per_key": [
+            3467,
+            4096
+          ],
+          "exact_state": [
+            14,
+            256
+          ],
+          "paired_query": [
+            92,
+            128
+          ],
+          "paired_query_and_preservation": [
+            4,
+            128
+          ],
+          "side_effect_rate": [
+            250,
+            1792
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            2882,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            66,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            392,
+            1792
+          ],
+          "drift_per_coordinate": 4.328824996948242
+        },
+        "32": {
+          "per_key": [
+            1549,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            24,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            609,
+            1792
+          ],
+          "drift_per_coordinate": 12.654632568359375
+        },
+        "128": {
+          "per_key": [
+            225,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            1,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            683,
+            1792
+          ],
+          "drift_per_coordinate": 15.941408157348633
+        }
+      }
+    },
+    {
+      "seed": 100,
+      "slots": 16,
+      "mode": "pair",
+      "temperature": 0.0,
+      "metrics": {
+        "0": {
+          "per_key": [
+            3444,
+            4096
+          ],
+          "exact_state": [
+            7,
+            256
+          ],
+          "paired_query": [
+            92,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            252,
+            1792
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            2943,
+            4096
+          ],
+          "exact_state": [
+            3,
+            256
+          ],
+          "paired_query": [
+            79,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            542,
+            1792
+          ],
+          "drift_per_coordinate": 5.4666748046875
+        },
+        "32": {
+          "per_key": [
+            1534,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            18,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1332,
+            1792
+          ],
+          "drift_per_coordinate": 20.5452880859375
+        },
+        "128": {
+          "per_key": [
+            259,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            2,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1684,
+            1792
+          ],
+          "drift_per_coordinate": 41.439697265625
+        }
+      }
+    },
+    {
+      "seed": 100,
+      "slots": 16,
+      "mode": "pair",
+      "temperature": 0.06,
+      "metrics": {
+        "0": {
+          "per_key": [
+            3444,
+            4096
+          ],
+          "exact_state": [
+            7,
+            256
+          ],
+          "paired_query": [
+            92,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            252,
+            1792
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            3067,
+            4096
+          ],
+          "exact_state": [
+            3,
+            256
+          ],
+          "paired_query": [
+            77,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            463,
+            1792
+          ],
+          "drift_per_coordinate": 4.087599277496338
+        },
+        "32": {
+          "per_key": [
+            1845,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            22,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1117,
+            1792
+          ],
+          "drift_per_coordinate": 14.875592231750488
+        },
+        "128": {
+          "per_key": [
+            298,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            0,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1673,
+            1792
+          ],
+          "drift_per_coordinate": 30.312057495117188
+        }
+      }
+    },
+    {
+      "seed": 100,
+      "slots": 16,
+      "mode": "pair",
+      "temperature": 0.12,
+      "metrics": {
+        "0": {
+          "per_key": [
+            3444,
+            4096
+          ],
+          "exact_state": [
+            7,
+            256
+          ],
+          "paired_query": [
+            92,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            252,
+            1792
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            3153,
+            4096
+          ],
+          "exact_state": [
+            4,
+            256
+          ],
+          "paired_query": [
+            84,
+            128
+          ],
+          "paired_query_and_preservation": [
+            1,
+            128
+          ],
+          "side_effect_rate": [
+            402,
+            1792
+          ],
+          "drift_per_coordinate": 3.493833303451538
+        },
+        "32": {
+          "per_key": [
+            2011,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            23,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            920,
+            1792
+          ],
+          "drift_per_coordinate": 11.463668823242188
+        },
+        "128": {
+          "per_key": [
+            324,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            0,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1634,
+            1792
+          ],
+          "drift_per_coordinate": 18.13102912902832
+        }
+      }
+    },
+    {
+      "seed": 100,
+      "slots": 16,
+      "mode": "pair",
+      "temperature": 0.24,
+      "metrics": {
+        "0": {
+          "per_key": [
+            3444,
+            4096
+          ],
+          "exact_state": [
+            7,
+            256
+          ],
+          "paired_query": [
+            92,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            252,
+            1792
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            2950,
+            4096
+          ],
+          "exact_state": [
+            1,
+            256
+          ],
+          "paired_query": [
+            85,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            398,
+            1792
+          ],
+          "drift_per_coordinate": 4.401549339294434
+        },
+        "32": {
+          "per_key": [
+            1568,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            30,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            650,
+            1792
+          ],
+          "drift_per_coordinate": 12.65914535522461
+        },
+        "128": {
+          "per_key": [
+            238,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            0,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            762,
+            1792
+          ],
+          "drift_per_coordinate": 16.116321563720703
+        }
+      }
+    },
+    {
+      "seed": 100,
+      "slots": 32,
+      "mode": "hadamard",
+      "temperature": 0.0,
+      "metrics": {
+        "0": {
+          "per_key": [
+            4869,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            45,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            870,
+            3840
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            3794,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            33,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1581,
+            3840
+          ],
+          "drift_per_coordinate": 12.5350341796875
+        },
+        "32": {
+          "per_key": [
+            1786,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            8,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            3094,
+            3840
+          ],
+          "drift_per_coordinate": 38.8524169921875
+        },
+        "128": {
+          "per_key": [
+            476,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            1,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            3595,
+            3840
+          ],
+          "drift_per_coordinate": 61.9984130859375
+        }
+      }
+    },
+    {
+      "seed": 100,
+      "slots": 32,
+      "mode": "hadamard",
+      "temperature": 0.06,
+      "metrics": {
+        "0": {
+          "per_key": [
+            4869,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            45,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            870,
+            3840
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            3966,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            38,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1398,
+            3840
+          ],
+          "drift_per_coordinate": 10.616939544677734
+        },
+        "32": {
+          "per_key": [
+            1991,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            7,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            2721,
+            3840
+          ],
+          "drift_per_coordinate": 32.54750061035156
+        },
+        "128": {
+          "per_key": [
+            530,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            0,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            3587,
+            3840
+          ],
+          "drift_per_coordinate": 48.90839385986328
+        }
+      }
+    },
+    {
+      "seed": 100,
+      "slots": 32,
+      "mode": "hadamard",
+      "temperature": 0.12,
+      "metrics": {
+        "0": {
+          "per_key": [
+            4869,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            45,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            870,
+            3840
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            4149,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            42,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1165,
+            3840
+          ],
+          "drift_per_coordinate": 9.074193954467773
+        },
+        "32": {
+          "per_key": [
+            2359,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            13,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            2222,
+            3840
+          ],
+          "drift_per_coordinate": 26.376487731933594
+        },
+        "128": {
+          "per_key": [
+            556,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            0,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            3496,
+            3840
+          ],
+          "drift_per_coordinate": 33.47053146362305
+        }
+      }
+    },
+    {
+      "seed": 100,
+      "slots": 32,
+      "mode": "hadamard",
+      "temperature": 0.24,
+      "metrics": {
+        "0": {
+          "per_key": [
+            4869,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            45,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            870,
+            3840
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            4288,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            42,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            988,
+            3840
+          ],
+          "drift_per_coordinate": 7.96165657043457
+        },
+        "32": {
+          "per_key": [
+            2838,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            23,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1326,
+            3840
+          ],
+          "drift_per_coordinate": 22.167705535888672
+        },
+        "128": {
+          "per_key": [
+            614,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            1,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1477,
+            3840
+          ],
+          "drift_per_coordinate": 30.963415145874023
+        }
+      }
+    },
+    {
+      "seed": 100,
+      "slots": 32,
+      "mode": "pair",
+      "temperature": 0.0,
+      "metrics": {
+        "0": {
+          "per_key": [
+            4846,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            61,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            843,
+            3840
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            3861,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            38,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1566,
+            3840
+          ],
+          "drift_per_coordinate": 12.2646484375
+        },
+        "32": {
+          "per_key": [
+            1816,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            8,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            3046,
+            3840
+          ],
+          "drift_per_coordinate": 38.2689208984375
+        },
+        "128": {
+          "per_key": [
+            559,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            0,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            3590,
+            3840
+          ],
+          "drift_per_coordinate": 62.1024169921875
+        }
+      }
+    },
+    {
+      "seed": 100,
+      "slots": 32,
+      "mode": "pair",
+      "temperature": 0.06,
+      "metrics": {
+        "0": {
+          "per_key": [
+            4846,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            61,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            843,
+            3840
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            3979,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            44,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1345,
+            3840
+          ],
+          "drift_per_coordinate": 10.37905502319336
+        },
+        "32": {
+          "per_key": [
+            2002,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            9,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            2773,
+            3840
+          ],
+          "drift_per_coordinate": 31.4146671295166
+        },
+        "128": {
+          "per_key": [
+            529,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            1,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            3620,
+            3840
+          ],
+          "drift_per_coordinate": 48.820369720458984
+        }
+      }
+    },
+    {
+      "seed": 100,
+      "slots": 32,
+      "mode": "pair",
+      "temperature": 0.12,
+      "metrics": {
+        "0": {
+          "per_key": [
+            4846,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            61,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            843,
+            3840
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            4149,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            42,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1167,
+            3840
+          ],
+          "drift_per_coordinate": 8.923555374145508
+        },
+        "32": {
+          "per_key": [
+            2410,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            19,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            2197,
+            3840
+          ],
+          "drift_per_coordinate": 25.53057861328125
+        },
+        "128": {
+          "per_key": [
+            587,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            0,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            3488,
+            3840
+          ],
+          "drift_per_coordinate": 33.49657440185547
+        }
+      }
+    },
+    {
+      "seed": 100,
+      "slots": 32,
+      "mode": "pair",
+      "temperature": 0.24,
+      "metrics": {
+        "0": {
+          "per_key": [
+            4846,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            61,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            843,
+            3840
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            4324,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            53,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            998,
+            3840
+          ],
+          "drift_per_coordinate": 7.973993301391602
+        },
+        "32": {
+          "per_key": [
+            2825,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            25,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1352,
+            3840
+          ],
+          "drift_per_coordinate": 21.909639358520508
+        },
+        "128": {
+          "per_key": [
+            640,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            1,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1470,
+            3840
+          ],
+          "drift_per_coordinate": 31.395662307739258
+        }
+      }
+    },
+    {
+      "seed": 101,
+      "slots": 8,
+      "mode": "hadamard",
+      "temperature": 0.0,
+      "metrics": {
+        "0": {
+          "per_key": [
+            2002,
+            2048
+          ],
+          "exact_state": [
+            211,
+            256
+          ],
+          "paired_query": [
+            118,
+            128
+          ],
+          "paired_query_and_preservation": [
+            95,
+            128
+          ],
+          "side_effect_rate": [
+            24,
+            768
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            1961,
+            2048
+          ],
+          "exact_state": [
+            186,
+            256
+          ],
+          "paired_query": [
+            117,
+            128
+          ],
+          "paired_query_and_preservation": [
+            76,
+            128
+          ],
+          "side_effect_rate": [
+            53,
+            768
+          ],
+          "drift_per_coordinate": 0.60986328125
+        },
+        "32": {
+          "per_key": [
+            1794,
+            2048
+          ],
+          "exact_state": [
+            134,
+            256
+          ],
+          "paired_query": [
+            103,
+            128
+          ],
+          "paired_query_and_preservation": [
+            39,
+            128
+          ],
+          "side_effect_rate": [
+            162,
+            768
+          ],
+          "drift_per_coordinate": 2.6055908203125
+        },
+        "128": {
+          "per_key": [
+            889,
+            2048
+          ],
+          "exact_state": [
+            18,
+            256
+          ],
+          "paired_query": [
+            16,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            590,
+            768
+          ],
+          "drift_per_coordinate": 13.7646484375
+        }
+      }
+    },
+    {
+      "seed": 101,
+      "slots": 8,
+      "mode": "hadamard",
+      "temperature": 0.06,
+      "metrics": {
+        "0": {
+          "per_key": [
+            2002,
+            2048
+          ],
+          "exact_state": [
+            211,
+            256
+          ],
+          "paired_query": [
+            118,
+            128
+          ],
+          "paired_query_and_preservation": [
+            95,
+            128
+          ],
+          "side_effect_rate": [
+            24,
+            768
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            1973,
+            2048
+          ],
+          "exact_state": [
+            189,
+            256
+          ],
+          "paired_query": [
+            119,
+            128
+          ],
+          "paired_query_and_preservation": [
+            80,
+            128
+          ],
+          "side_effect_rate": [
+            45,
+            768
+          ],
+          "drift_per_coordinate": 0.44101476669311523
+        },
+        "32": {
+          "per_key": [
+            1801,
+            2048
+          ],
+          "exact_state": [
+            115,
+            256
+          ],
+          "paired_query": [
+            104,
+            128
+          ],
+          "paired_query_and_preservation": [
+            34,
+            128
+          ],
+          "side_effect_rate": [
+            149,
+            768
+          ],
+          "drift_per_coordinate": 2.1732475757598877
+        },
+        "128": {
+          "per_key": [
+            986,
+            2048
+          ],
+          "exact_state": [
+            5,
+            256
+          ],
+          "paired_query": [
+            32,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            553,
+            768
+          ],
+          "drift_per_coordinate": 10.37640380859375
+        }
+      }
+    },
+    {
+      "seed": 101,
+      "slots": 8,
+      "mode": "hadamard",
+      "temperature": 0.12,
+      "metrics": {
+        "0": {
+          "per_key": [
+            2002,
+            2048
+          ],
+          "exact_state": [
+            211,
+            256
+          ],
+          "paired_query": [
+            118,
+            128
+          ],
+          "paired_query_and_preservation": [
+            95,
+            128
+          ],
+          "side_effect_rate": [
+            24,
+            768
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            1947,
+            2048
+          ],
+          "exact_state": [
+            164,
+            256
+          ],
+          "paired_query": [
+            119,
+            128
+          ],
+          "paired_query_and_preservation": [
+            65,
+            128
+          ],
+          "side_effect_rate": [
+            56,
+            768
+          ],
+          "drift_per_coordinate": 0.6662890911102295
+        },
+        "32": {
+          "per_key": [
+            1677,
+            2048
+          ],
+          "exact_state": [
+            54,
+            256
+          ],
+          "paired_query": [
+            86,
+            128
+          ],
+          "paired_query_and_preservation": [
+            12,
+            128
+          ],
+          "side_effect_rate": [
+            203,
+            768
+          ],
+          "drift_per_coordinate": 2.6713197231292725
+        },
+        "128": {
+          "per_key": [
+            622,
+            2048
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            14,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            627,
+            768
+          ],
+          "drift_per_coordinate": 9.64569091796875
+        }
+      }
+    },
+    {
+      "seed": 101,
+      "slots": 8,
+      "mode": "hadamard",
+      "temperature": 0.24,
+      "metrics": {
+        "0": {
+          "per_key": [
+            2002,
+            2048
+          ],
+          "exact_state": [
+            211,
+            256
+          ],
+          "paired_query": [
+            118,
+            128
+          ],
+          "paired_query_and_preservation": [
+            95,
+            128
+          ],
+          "side_effect_rate": [
+            24,
+            768
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            1630,
+            2048
+          ],
+          "exact_state": [
+            30,
+            256
+          ],
+          "paired_query": [
+            97,
+            128
+          ],
+          "paired_query_and_preservation": [
+            11,
+            128
+          ],
+          "side_effect_rate": [
+            144,
+            768
+          ],
+          "drift_per_coordinate": 2.6260881423950195
+        },
+        "32": {
+          "per_key": [
+            497,
+            2048
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            10,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            352,
+            768
+          ],
+          "drift_per_coordinate": 7.1178765296936035
+        },
+        "128": {
+          "per_key": [
+            141,
+            2048
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            0,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            300,
+            768
+          ],
+          "drift_per_coordinate": 8.10940170288086
+        }
+      }
+    },
+    {
+      "seed": 101,
+      "slots": 8,
+      "mode": "pair",
+      "temperature": 0.0,
+      "metrics": {
+        "0": {
+          "per_key": [
+            2005,
+            2048
+          ],
+          "exact_state": [
+            217,
+            256
+          ],
+          "paired_query": [
+            124,
+            128
+          ],
+          "paired_query_and_preservation": [
+            99,
+            128
+          ],
+          "side_effect_rate": [
+            27,
+            768
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            1959,
+            2048
+          ],
+          "exact_state": [
+            182,
+            256
+          ],
+          "paired_query": [
+            120,
+            128
+          ],
+          "paired_query_and_preservation": [
+            78,
+            128
+          ],
+          "side_effect_rate": [
+            52,
+            768
+          ],
+          "drift_per_coordinate": 0.5206298828125
+        },
+        "32": {
+          "per_key": [
+            1789,
+            2048
+          ],
+          "exact_state": [
+            134,
+            256
+          ],
+          "paired_query": [
+            102,
+            128
+          ],
+          "paired_query_and_preservation": [
+            44,
+            128
+          ],
+          "side_effect_rate": [
+            159,
+            768
+          ],
+          "drift_per_coordinate": 2.6129150390625
+        },
+        "128": {
+          "per_key": [
+            972,
+            2048
+          ],
+          "exact_state": [
+            25,
+            256
+          ],
+          "paired_query": [
+            35,
+            128
+          ],
+          "paired_query_and_preservation": [
+            3,
+            128
+          ],
+          "side_effect_rate": [
+            564,
+            768
+          ],
+          "drift_per_coordinate": 12.5164794921875
+        }
+      }
+    },
+    {
+      "seed": 101,
+      "slots": 8,
+      "mode": "pair",
+      "temperature": 0.06,
+      "metrics": {
+        "0": {
+          "per_key": [
+            2005,
+            2048
+          ],
+          "exact_state": [
+            217,
+            256
+          ],
+          "paired_query": [
+            124,
+            128
+          ],
+          "paired_query_and_preservation": [
+            99,
+            128
+          ],
+          "side_effect_rate": [
+            27,
+            768
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            1970,
+            2048
+          ],
+          "exact_state": [
+            185,
+            256
+          ],
+          "paired_query": [
+            120,
+            128
+          ],
+          "paired_query_and_preservation": [
+            77,
+            128
+          ],
+          "side_effect_rate": [
+            47,
+            768
+          ],
+          "drift_per_coordinate": 0.329659640789032
+        },
+        "32": {
+          "per_key": [
+            1780,
+            2048
+          ],
+          "exact_state": [
+            113,
+            256
+          ],
+          "paired_query": [
+            99,
+            128
+          ],
+          "paired_query_and_preservation": [
+            37,
+            128
+          ],
+          "side_effect_rate": [
+            149,
+            768
+          ],
+          "drift_per_coordinate": 2.2323999404907227
+        },
+        "128": {
+          "per_key": [
+            954,
+            2048
+          ],
+          "exact_state": [
+            6,
+            256
+          ],
+          "paired_query": [
+            34,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            568,
+            768
+          ],
+          "drift_per_coordinate": 10.329700469970703
+        }
+      }
+    },
+    {
+      "seed": 101,
+      "slots": 8,
+      "mode": "pair",
+      "temperature": 0.12,
+      "metrics": {
+        "0": {
+          "per_key": [
+            2005,
+            2048
+          ],
+          "exact_state": [
+            217,
+            256
+          ],
+          "paired_query": [
+            124,
+            128
+          ],
+          "paired_query_and_preservation": [
+            99,
+            128
+          ],
+          "side_effect_rate": [
+            27,
+            768
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            1954,
+            2048
+          ],
+          "exact_state": [
+            174,
+            256
+          ],
+          "paired_query": [
+            116,
+            128
+          ],
+          "paired_query_and_preservation": [
+            73,
+            128
+          ],
+          "side_effect_rate": [
+            49,
+            768
+          ],
+          "drift_per_coordinate": 0.5243278741836548
+        },
+        "32": {
+          "per_key": [
+            1645,
+            2048
+          ],
+          "exact_state": [
+            46,
+            256
+          ],
+          "paired_query": [
+            83,
+            128
+          ],
+          "paired_query_and_preservation": [
+            13,
+            128
+          ],
+          "side_effect_rate": [
+            204,
+            768
+          ],
+          "drift_per_coordinate": 2.829939603805542
+        },
+        "128": {
+          "per_key": [
+            629,
+            2048
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            12,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            634,
+            768
+          ],
+          "drift_per_coordinate": 9.444698333740234
+        }
+      }
+    },
+    {
+      "seed": 101,
+      "slots": 8,
+      "mode": "pair",
+      "temperature": 0.24,
+      "metrics": {
+        "0": {
+          "per_key": [
+            2005,
+            2048
+          ],
+          "exact_state": [
+            217,
+            256
+          ],
+          "paired_query": [
+            124,
+            128
+          ],
+          "paired_query_and_preservation": [
+            99,
+            128
+          ],
+          "side_effect_rate": [
+            27,
+            768
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            1646,
+            2048
+          ],
+          "exact_state": [
+            29,
+            256
+          ],
+          "paired_query": [
+            87,
+            128
+          ],
+          "paired_query_and_preservation": [
+            7,
+            128
+          ],
+          "side_effect_rate": [
+            149,
+            768
+          ],
+          "drift_per_coordinate": 2.429176092147827
+        },
+        "32": {
+          "per_key": [
+            452,
+            2048
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            13,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            333,
+            768
+          ],
+          "drift_per_coordinate": 7.178215026855469
+        },
+        "128": {
+          "per_key": [
+            145,
+            2048
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            0,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            322,
+            768
+          ],
+          "drift_per_coordinate": 7.952121257781982
+        }
+      }
+    },
+    {
+      "seed": 101,
+      "slots": 16,
+      "mode": "hadamard",
+      "temperature": 0.0,
+      "metrics": {
+        "0": {
+          "per_key": [
+            3465,
+            4096
+          ],
+          "exact_state": [
+            12,
+            256
+          ],
+          "paired_query": [
+            91,
+            128
+          ],
+          "paired_query_and_preservation": [
+            1,
+            128
+          ],
+          "side_effect_rate": [
+            272,
+            1792
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            3013,
+            4096
+          ],
+          "exact_state": [
+            7,
+            256
+          ],
+          "paired_query": [
+            79,
+            128
+          ],
+          "paired_query_and_preservation": [
+            1,
+            128
+          ],
+          "side_effect_rate": [
+            519,
+            1792
+          ],
+          "drift_per_coordinate": 4.7305908203125
+        },
+        "32": {
+          "per_key": [
+            1478,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            17,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1344,
+            1792
+          ],
+          "drift_per_coordinate": 20.436767578125
+        },
+        "128": {
+          "per_key": [
+            286,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            1,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1683,
+            1792
+          ],
+          "drift_per_coordinate": 41.3443603515625
+        }
+      }
+    },
+    {
+      "seed": 101,
+      "slots": 16,
+      "mode": "hadamard",
+      "temperature": 0.06,
+      "metrics": {
+        "0": {
+          "per_key": [
+            3465,
+            4096
+          ],
+          "exact_state": [
+            12,
+            256
+          ],
+          "paired_query": [
+            91,
+            128
+          ],
+          "paired_query_and_preservation": [
+            1,
+            128
+          ],
+          "side_effect_rate": [
+            272,
+            1792
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            3114,
+            4096
+          ],
+          "exact_state": [
+            3,
+            256
+          ],
+          "paired_query": [
+            87,
+            128
+          ],
+          "paired_query_and_preservation": [
+            1,
+            128
+          ],
+          "side_effect_rate": [
+            458,
+            1792
+          ],
+          "drift_per_coordinate": 3.4741296768188477
+        },
+        "32": {
+          "per_key": [
+            1811,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            37,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1155,
+            1792
+          ],
+          "drift_per_coordinate": 14.622346878051758
+        },
+        "128": {
+          "per_key": [
+            327,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            1,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1692,
+            1792
+          ],
+          "drift_per_coordinate": 30.612651824951172
+        }
+      }
+    },
+    {
+      "seed": 101,
+      "slots": 16,
+      "mode": "hadamard",
+      "temperature": 0.12,
+      "metrics": {
+        "0": {
+          "per_key": [
+            3465,
+            4096
+          ],
+          "exact_state": [
+            12,
+            256
+          ],
+          "paired_query": [
+            91,
+            128
+          ],
+          "paired_query_and_preservation": [
+            1,
+            128
+          ],
+          "side_effect_rate": [
+            272,
+            1792
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            3166,
+            4096
+          ],
+          "exact_state": [
+            3,
+            256
+          ],
+          "paired_query": [
+            93,
+            128
+          ],
+          "paired_query_and_preservation": [
+            1,
+            128
+          ],
+          "side_effect_rate": [
+            406,
+            1792
+          ],
+          "drift_per_coordinate": 3.055251359939575
+        },
+        "32": {
+          "per_key": [
+            1959,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            38,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            975,
+            1792
+          ],
+          "drift_per_coordinate": 11.371206283569336
+        },
+        "128": {
+          "per_key": [
+            338,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            0,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1637,
+            1792
+          ],
+          "drift_per_coordinate": 17.990882873535156
+        }
+      }
+    },
+    {
+      "seed": 101,
+      "slots": 16,
+      "mode": "hadamard",
+      "temperature": 0.24,
+      "metrics": {
+        "0": {
+          "per_key": [
+            3465,
+            4096
+          ],
+          "exact_state": [
+            12,
+            256
+          ],
+          "paired_query": [
+            91,
+            128
+          ],
+          "paired_query_and_preservation": [
+            1,
+            128
+          ],
+          "side_effect_rate": [
+            272,
+            1792
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            3065,
+            4096
+          ],
+          "exact_state": [
+            2,
+            256
+          ],
+          "paired_query": [
+            85,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            395,
+            1792
+          ],
+          "drift_per_coordinate": 4.029514312744141
+        },
+        "32": {
+          "per_key": [
+            1599,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            25,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            667,
+            1792
+          ],
+          "drift_per_coordinate": 12.208860397338867
+        },
+        "128": {
+          "per_key": [
+            258,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            1,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            751,
+            1792
+          ],
+          "drift_per_coordinate": 15.893104553222656
+        }
+      }
+    },
+    {
+      "seed": 101,
+      "slots": 16,
+      "mode": "pair",
+      "temperature": 0.0,
+      "metrics": {
+        "0": {
+          "per_key": [
+            3470,
+            4096
+          ],
+          "exact_state": [
+            13,
+            256
+          ],
+          "paired_query": [
+            93,
+            128
+          ],
+          "paired_query_and_preservation": [
+            5,
+            128
+          ],
+          "side_effect_rate": [
+            252,
+            1792
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            3053,
+            4096
+          ],
+          "exact_state": [
+            3,
+            256
+          ],
+          "paired_query": [
+            79,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            496,
+            1792
+          ],
+          "drift_per_coordinate": 4.5032958984375
+        },
+        "32": {
+          "per_key": [
+            1657,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            19,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1262,
+            1792
+          ],
+          "drift_per_coordinate": 18.4708251953125
+        },
+        "128": {
+          "per_key": [
+            259,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            0,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1691,
+            1792
+          ],
+          "drift_per_coordinate": 40.9476318359375
+        }
+      }
+    },
+    {
+      "seed": 101,
+      "slots": 16,
+      "mode": "pair",
+      "temperature": 0.06,
+      "metrics": {
+        "0": {
+          "per_key": [
+            3470,
+            4096
+          ],
+          "exact_state": [
+            13,
+            256
+          ],
+          "paired_query": [
+            93,
+            128
+          ],
+          "paired_query_and_preservation": [
+            5,
+            128
+          ],
+          "side_effect_rate": [
+            252,
+            1792
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            3134,
+            4096
+          ],
+          "exact_state": [
+            6,
+            256
+          ],
+          "paired_query": [
+            85,
+            128
+          ],
+          "paired_query_and_preservation": [
+            1,
+            128
+          ],
+          "side_effect_rate": [
+            428,
+            1792
+          ],
+          "drift_per_coordinate": 3.5963597297668457
+        },
+        "32": {
+          "per_key": [
+            1843,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            23,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1163,
+            1792
+          ],
+          "drift_per_coordinate": 14.338793754577637
+        },
+        "128": {
+          "per_key": [
+            314,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            0,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1669,
+            1792
+          ],
+          "drift_per_coordinate": 29.929039001464844
+        }
+      }
+    },
+    {
+      "seed": 101,
+      "slots": 16,
+      "mode": "pair",
+      "temperature": 0.12,
+      "metrics": {
+        "0": {
+          "per_key": [
+            3470,
+            4096
+          ],
+          "exact_state": [
+            13,
+            256
+          ],
+          "paired_query": [
+            93,
+            128
+          ],
+          "paired_query_and_preservation": [
+            5,
+            128
+          ],
+          "side_effect_rate": [
+            252,
+            1792
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            3171,
+            4096
+          ],
+          "exact_state": [
+            6,
+            256
+          ],
+          "paired_query": [
+            87,
+            128
+          ],
+          "paired_query_and_preservation": [
+            1,
+            128
+          ],
+          "side_effect_rate": [
+            396,
+            1792
+          ],
+          "drift_per_coordinate": 3.196227788925171
+        },
+        "32": {
+          "per_key": [
+            2060,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            29,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            948,
+            1792
+          ],
+          "drift_per_coordinate": 10.747699737548828
+        },
+        "128": {
+          "per_key": [
+            354,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            1,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1613,
+            1792
+          ],
+          "drift_per_coordinate": 17.50981903076172
+        }
+      }
+    },
+    {
+      "seed": 101,
+      "slots": 16,
+      "mode": "pair",
+      "temperature": 0.24,
+      "metrics": {
+        "0": {
+          "per_key": [
+            3470,
+            4096
+          ],
+          "exact_state": [
+            13,
+            256
+          ],
+          "paired_query": [
+            93,
+            128
+          ],
+          "paired_query_and_preservation": [
+            5,
+            128
+          ],
+          "side_effect_rate": [
+            252,
+            1792
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            2994,
+            4096
+          ],
+          "exact_state": [
+            1,
+            256
+          ],
+          "paired_query": [
+            86,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            390,
+            1792
+          ],
+          "drift_per_coordinate": 4.218672275543213
+        },
+        "32": {
+          "per_key": [
+            1591,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            21,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            671,
+            1792
+          ],
+          "drift_per_coordinate": 12.195241928100586
+        },
+        "128": {
+          "per_key": [
+            235,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            2,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            731,
+            1792
+          ],
+          "drift_per_coordinate": 15.715557098388672
+        }
+      }
+    },
+    {
+      "seed": 101,
+      "slots": 32,
+      "mode": "hadamard",
+      "temperature": 0.0,
+      "metrics": {
+        "0": {
+          "per_key": [
+            4792,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            46,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            858,
+            3840
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            3855,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            34,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1596,
+            3840
+          ],
+          "drift_per_coordinate": 12.236083984375
+        },
+        "32": {
+          "per_key": [
+            1825,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            6,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            3117,
+            3840
+          ],
+          "drift_per_coordinate": 38.249755859375
+        },
+        "128": {
+          "per_key": [
+            502,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            1,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            3594,
+            3840
+          ],
+          "drift_per_coordinate": 62.121826171875
+        }
+      }
+    },
+    {
+      "seed": 101,
+      "slots": 32,
+      "mode": "hadamard",
+      "temperature": 0.06,
+      "metrics": {
+        "0": {
+          "per_key": [
+            4792,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            46,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            858,
+            3840
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            3984,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            37,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1415,
+            3840
+          ],
+          "drift_per_coordinate": 10.048070907592773
+        },
+        "32": {
+          "per_key": [
+            1990,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            13,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            2787,
+            3840
+          ],
+          "drift_per_coordinate": 31.43077850341797
+        },
+        "128": {
+          "per_key": [
+            541,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            1,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            3607,
+            3840
+          ],
+          "drift_per_coordinate": 49.003700256347656
+        }
+      }
+    },
+    {
+      "seed": 101,
+      "slots": 32,
+      "mode": "hadamard",
+      "temperature": 0.12,
+      "metrics": {
+        "0": {
+          "per_key": [
+            4792,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            46,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            858,
+            3840
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            4114,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            44,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1206,
+            3840
+          ],
+          "drift_per_coordinate": 8.611101150512695
+        },
+        "32": {
+          "per_key": [
+            2386,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            12,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            2143,
+            3840
+          ],
+          "drift_per_coordinate": 25.400976181030273
+        },
+        "128": {
+          "per_key": [
+            565,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            0,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            3429,
+            3840
+          ],
+          "drift_per_coordinate": 33.823326110839844
+        }
+      }
+    },
+    {
+      "seed": 101,
+      "slots": 32,
+      "mode": "hadamard",
+      "temperature": 0.24,
+      "metrics": {
+        "0": {
+          "per_key": [
+            4792,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            46,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            858,
+            3840
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            4217,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            45,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            997,
+            3840
+          ],
+          "drift_per_coordinate": 7.662679195404053
+        },
+        "32": {
+          "per_key": [
+            2840,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            25,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1388,
+            3840
+          ],
+          "drift_per_coordinate": 21.872262954711914
+        },
+        "128": {
+          "per_key": [
+            648,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            1,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1420,
+            3840
+          ],
+          "drift_per_coordinate": 31.99394416809082
+        }
+      }
+    },
+    {
+      "seed": 101,
+      "slots": 32,
+      "mode": "pair",
+      "temperature": 0.0,
+      "metrics": {
+        "0": {
+          "per_key": [
+            4932,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            53,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            837,
+            3840
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            3914,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            32,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1534,
+            3840
+          ],
+          "drift_per_coordinate": 12.1573486328125
+        },
+        "32": {
+          "per_key": [
+            1845,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            9,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            3050,
+            3840
+          ],
+          "drift_per_coordinate": 38.1866455078125
+        },
+        "128": {
+          "per_key": [
+            511,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            0,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            3589,
+            3840
+          ],
+          "drift_per_coordinate": 63.1474609375
+        }
+      }
+    },
+    {
+      "seed": 101,
+      "slots": 32,
+      "mode": "pair",
+      "temperature": 0.06,
+      "metrics": {
+        "0": {
+          "per_key": [
+            4932,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            53,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            837,
+            3840
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            4083,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            38,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1303,
+            3840
+          ],
+          "drift_per_coordinate": 10.189367294311523
+        },
+        "32": {
+          "per_key": [
+            2118,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            6,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            2675,
+            3840
+          ],
+          "drift_per_coordinate": 31.6777400970459
+        },
+        "128": {
+          "per_key": [
+            529,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            0,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            3566,
+            3840
+          ],
+          "drift_per_coordinate": 48.494789123535156
+        }
+      }
+    },
+    {
+      "seed": 101,
+      "slots": 32,
+      "mode": "pair",
+      "temperature": 0.12,
+      "metrics": {
+        "0": {
+          "per_key": [
+            4932,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            53,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            837,
+            3840
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            4227,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            43,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1143,
+            3840
+          ],
+          "drift_per_coordinate": 8.76738452911377
+        },
+        "32": {
+          "per_key": [
+            2449,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            10,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            2152,
+            3840
+          ],
+          "drift_per_coordinate": 25.587841033935547
+        },
+        "128": {
+          "per_key": [
+            534,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            0,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            3492,
+            3840
+          ],
+          "drift_per_coordinate": 33.781681060791016
+        }
+      }
+    },
+    {
+      "seed": 101,
+      "slots": 32,
+      "mode": "pair",
+      "temperature": 0.24,
+      "metrics": {
+        "0": {
+          "per_key": [
+            4932,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            53,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            837,
+            3840
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            4348,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            49,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            997,
+            3840
+          ],
+          "drift_per_coordinate": 7.750370979309082
+        },
+        "32": {
+          "per_key": [
+            2826,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            11,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1309,
+            3840
+          ],
+          "drift_per_coordinate": 21.91788673400879
+        },
+        "128": {
+          "per_key": [
+            647,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            2,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1431,
+            3840
+          ],
+          "drift_per_coordinate": 31.73834228515625
+        }
+      }
+    },
+    {
+      "seed": 102,
+      "slots": 8,
+      "mode": "hadamard",
+      "temperature": 0.0,
+      "metrics": {
+        "0": {
+          "per_key": [
+            2019,
+            2048
+          ],
+          "exact_state": [
+            227,
+            256
+          ],
+          "paired_query": [
+            118,
+            128
+          ],
+          "paired_query_and_preservation": [
+            105,
+            128
+          ],
+          "side_effect_rate": [
+            12,
+            768
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            1963,
+            2048
+          ],
+          "exact_state": [
+            188,
+            256
+          ],
+          "paired_query": [
+            113,
+            128
+          ],
+          "paired_query_and_preservation": [
+            81,
+            128
+          ],
+          "side_effect_rate": [
+            44,
+            768
+          ],
+          "drift_per_coordinate": 0.5352783203125
+        },
+        "32": {
+          "per_key": [
+            1743,
+            2048
+          ],
+          "exact_state": [
+            122,
+            256
+          ],
+          "paired_query": [
+            91,
+            128
+          ],
+          "paired_query_and_preservation": [
+            35,
+            128
+          ],
+          "side_effect_rate": [
+            195,
+            768
+          ],
+          "drift_per_coordinate": 3.1678466796875
+        },
+        "128": {
+          "per_key": [
+            771,
+            2048
+          ],
+          "exact_state": [
+            19,
+            256
+          ],
+          "paired_query": [
+            19,
+            128
+          ],
+          "paired_query_and_preservation": [
+            2,
+            128
+          ],
+          "side_effect_rate": [
+            627,
+            768
+          ],
+          "drift_per_coordinate": 14.889892578125
+        }
+      }
+    },
+    {
+      "seed": 102,
+      "slots": 8,
+      "mode": "hadamard",
+      "temperature": 0.06,
+      "metrics": {
+        "0": {
+          "per_key": [
+            2019,
+            2048
+          ],
+          "exact_state": [
+            227,
+            256
+          ],
+          "paired_query": [
+            118,
+            128
+          ],
+          "paired_query_and_preservation": [
+            105,
+            128
+          ],
+          "side_effect_rate": [
+            12,
+            768
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            1958,
+            2048
+          ],
+          "exact_state": [
+            184,
+            256
+          ],
+          "paired_query": [
+            115,
+            128
+          ],
+          "paired_query_and_preservation": [
+            79,
+            128
+          ],
+          "side_effect_rate": [
+            49,
+            768
+          ],
+          "drift_per_coordinate": 0.44052186608314514
+        },
+        "32": {
+          "per_key": [
+            1756,
+            2048
+          ],
+          "exact_state": [
+            99,
+            256
+          ],
+          "paired_query": [
+            94,
+            128
+          ],
+          "paired_query_and_preservation": [
+            26,
+            128
+          ],
+          "side_effect_rate": [
+            169,
+            768
+          ],
+          "drift_per_coordinate": 2.4540319442749023
+        },
+        "128": {
+          "per_key": [
+            752,
+            2048
+          ],
+          "exact_state": [
+            4,
+            256
+          ],
+          "paired_query": [
+            17,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            627,
+            768
+          ],
+          "drift_per_coordinate": 12.254890441894531
+        }
+      }
+    },
+    {
+      "seed": 102,
+      "slots": 8,
+      "mode": "hadamard",
+      "temperature": 0.12,
+      "metrics": {
+        "0": {
+          "per_key": [
+            2019,
+            2048
+          ],
+          "exact_state": [
+            227,
+            256
+          ],
+          "paired_query": [
+            118,
+            128
+          ],
+          "paired_query_and_preservation": [
+            105,
+            128
+          ],
+          "side_effect_rate": [
+            12,
+            768
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            1928,
+            2048
+          ],
+          "exact_state": [
+            154,
+            256
+          ],
+          "paired_query": [
+            107,
+            128
+          ],
+          "paired_query_and_preservation": [
+            56,
+            128
+          ],
+          "side_effect_rate": [
+            67,
+            768
+          ],
+          "drift_per_coordinate": 0.6371656060218811
+        },
+        "32": {
+          "per_key": [
+            1604,
+            2048
+          ],
+          "exact_state": [
+            36,
+            256
+          ],
+          "paired_query": [
+            74,
+            128
+          ],
+          "paired_query_and_preservation": [
+            7,
+            128
+          ],
+          "side_effect_rate": [
+            232,
+            768
+          ],
+          "drift_per_coordinate": 3.0943641662597656
+        },
+        "128": {
+          "per_key": [
+            575,
+            2048
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            10,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            646,
+            768
+          ],
+          "drift_per_coordinate": 9.614906311035156
+        }
+      }
+    },
+    {
+      "seed": 102,
+      "slots": 8,
+      "mode": "hadamard",
+      "temperature": 0.24,
+      "metrics": {
+        "0": {
+          "per_key": [
+            2019,
+            2048
+          ],
+          "exact_state": [
+            227,
+            256
+          ],
+          "paired_query": [
+            118,
+            128
+          ],
+          "paired_query_and_preservation": [
+            105,
+            128
+          ],
+          "side_effect_rate": [
+            12,
+            768
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            1624,
+            2048
+          ],
+          "exact_state": [
+            35,
+            256
+          ],
+          "paired_query": [
+            84,
+            128
+          ],
+          "paired_query_and_preservation": [
+            13,
+            128
+          ],
+          "side_effect_rate": [
+            147,
+            768
+          ],
+          "drift_per_coordinate": 2.488008499145508
+        },
+        "32": {
+          "per_key": [
+            449,
+            2048
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            13,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            356,
+            768
+          ],
+          "drift_per_coordinate": 7.280970573425293
+        },
+        "128": {
+          "per_key": [
+            118,
+            2048
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            1,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            342,
+            768
+          ],
+          "drift_per_coordinate": 7.961666584014893
+        }
+      }
+    },
+    {
+      "seed": 102,
+      "slots": 8,
+      "mode": "pair",
+      "temperature": 0.0,
+      "metrics": {
+        "0": {
+          "per_key": [
+            2020,
+            2048
+          ],
+          "exact_state": [
+            228,
+            256
+          ],
+          "paired_query": [
+            123,
+            128
+          ],
+          "paired_query_and_preservation": [
+            102,
+            128
+          ],
+          "side_effect_rate": [
+            21,
+            768
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            1974,
+            2048
+          ],
+          "exact_state": [
+            199,
+            256
+          ],
+          "paired_query": [
+            118,
+            128
+          ],
+          "paired_query_and_preservation": [
+            83,
+            128
+          ],
+          "side_effect_rate": [
+            46,
+            768
+          ],
+          "drift_per_coordinate": 0.5313720703125
+        },
+        "32": {
+          "per_key": [
+            1788,
+            2048
+          ],
+          "exact_state": [
+            139,
+            256
+          ],
+          "paired_query": [
+            95,
+            128
+          ],
+          "paired_query_and_preservation": [
+            48,
+            128
+          ],
+          "side_effect_rate": [
+            153,
+            768
+          ],
+          "drift_per_coordinate": 2.6849365234375
+        },
+        "128": {
+          "per_key": [
+            991,
+            2048
+          ],
+          "exact_state": [
+            27,
+            256
+          ],
+          "paired_query": [
+            35,
+            128
+          ],
+          "paired_query_and_preservation": [
+            3,
+            128
+          ],
+          "side_effect_rate": [
+            554,
+            768
+          ],
+          "drift_per_coordinate": 12.34619140625
+        }
+      }
+    },
+    {
+      "seed": 102,
+      "slots": 8,
+      "mode": "pair",
+      "temperature": 0.06,
+      "metrics": {
+        "0": {
+          "per_key": [
+            2020,
+            2048
+          ],
+          "exact_state": [
+            228,
+            256
+          ],
+          "paired_query": [
+            123,
+            128
+          ],
+          "paired_query_and_preservation": [
+            102,
+            128
+          ],
+          "side_effect_rate": [
+            21,
+            768
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            1980,
+            2048
+          ],
+          "exact_state": [
+            194,
+            256
+          ],
+          "paired_query": [
+            120,
+            128
+          ],
+          "paired_query_and_preservation": [
+            80,
+            128
+          ],
+          "side_effect_rate": [
+            43,
+            768
+          ],
+          "drift_per_coordinate": 0.38849398493766785
+        },
+        "32": {
+          "per_key": [
+            1827,
+            2048
+          ],
+          "exact_state": [
+            113,
+            256
+          ],
+          "paired_query": [
+            108,
+            128
+          ],
+          "paired_query_and_preservation": [
+            29,
+            128
+          ],
+          "side_effect_rate": [
+            135,
+            768
+          ],
+          "drift_per_coordinate": 1.9974223375320435
+        },
+        "128": {
+          "per_key": [
+            963,
+            2048
+          ],
+          "exact_state": [
+            9,
+            256
+          ],
+          "paired_query": [
+            31,
+            128
+          ],
+          "paired_query_and_preservation": [
+            2,
+            128
+          ],
+          "side_effect_rate": [
+            571,
+            768
+          ],
+          "drift_per_coordinate": 10.179752349853516
+        }
+      }
+    },
+    {
+      "seed": 102,
+      "slots": 8,
+      "mode": "pair",
+      "temperature": 0.12,
+      "metrics": {
+        "0": {
+          "per_key": [
+            2020,
+            2048
+          ],
+          "exact_state": [
+            228,
+            256
+          ],
+          "paired_query": [
+            123,
+            128
+          ],
+          "paired_query_and_preservation": [
+            102,
+            128
+          ],
+          "side_effect_rate": [
+            21,
+            768
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            1955,
+            2048
+          ],
+          "exact_state": [
+            172,
+            256
+          ],
+          "paired_query": [
+            121,
+            128
+          ],
+          "paired_query_and_preservation": [
+            68,
+            128
+          ],
+          "side_effect_rate": [
+            59,
+            768
+          ],
+          "drift_per_coordinate": 0.5618914365768433
+        },
+        "32": {
+          "per_key": [
+            1659,
+            2048
+          ],
+          "exact_state": [
+            47,
+            256
+          ],
+          "paired_query": [
+            88,
+            128
+          ],
+          "paired_query_and_preservation": [
+            13,
+            128
+          ],
+          "side_effect_rate": [
+            195,
+            768
+          ],
+          "drift_per_coordinate": 2.798038959503174
+        },
+        "128": {
+          "per_key": [
+            609,
+            2048
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            18,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            647,
+            768
+          ],
+          "drift_per_coordinate": 9.490175247192383
+        }
+      }
+    },
+    {
+      "seed": 102,
+      "slots": 8,
+      "mode": "pair",
+      "temperature": 0.24,
+      "metrics": {
+        "0": {
+          "per_key": [
+            2020,
+            2048
+          ],
+          "exact_state": [
+            228,
+            256
+          ],
+          "paired_query": [
+            123,
+            128
+          ],
+          "paired_query_and_preservation": [
+            102,
+            128
+          ],
+          "side_effect_rate": [
+            21,
+            768
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            1653,
+            2048
+          ],
+          "exact_state": [
+            34,
+            256
+          ],
+          "paired_query": [
+            94,
+            128
+          ],
+          "paired_query_and_preservation": [
+            14,
+            128
+          ],
+          "side_effect_rate": [
+            126,
+            768
+          ],
+          "drift_per_coordinate": 2.405411720275879
+        },
+        "32": {
+          "per_key": [
+            475,
+            2048
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            15,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            356,
+            768
+          ],
+          "drift_per_coordinate": 7.2159528732299805
+        },
+        "128": {
+          "per_key": [
+            119,
+            2048
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            0,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            330,
+            768
+          ],
+          "drift_per_coordinate": 7.812161445617676
+        }
+      }
+    },
+    {
+      "seed": 102,
+      "slots": 16,
+      "mode": "hadamard",
+      "temperature": 0.0,
+      "metrics": {
+        "0": {
+          "per_key": [
+            3434,
+            4096
+          ],
+          "exact_state": [
+            12,
+            256
+          ],
+          "paired_query": [
+            89,
+            128
+          ],
+          "paired_query_and_preservation": [
+            2,
+            128
+          ],
+          "side_effect_rate": [
+            262,
+            1792
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            2985,
+            4096
+          ],
+          "exact_state": [
+            3,
+            256
+          ],
+          "paired_query": [
+            75,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            529,
+            1792
+          ],
+          "drift_per_coordinate": 5.080078125
+        },
+        "32": {
+          "per_key": [
+            1462,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            13,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1344,
+            1792
+          ],
+          "drift_per_coordinate": 20.968994140625
+        },
+        "128": {
+          "per_key": [
+            269,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            0,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1676,
+            1792
+          ],
+          "drift_per_coordinate": 41.64990234375
+        }
+      }
+    },
+    {
+      "seed": 102,
+      "slots": 16,
+      "mode": "hadamard",
+      "temperature": 0.06,
+      "metrics": {
+        "0": {
+          "per_key": [
+            3434,
+            4096
+          ],
+          "exact_state": [
+            12,
+            256
+          ],
+          "paired_query": [
+            89,
+            128
+          ],
+          "paired_query_and_preservation": [
+            2,
+            128
+          ],
+          "side_effect_rate": [
+            262,
+            1792
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            3073,
+            4096
+          ],
+          "exact_state": [
+            1,
+            256
+          ],
+          "paired_query": [
+            73,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            443,
+            1792
+          ],
+          "drift_per_coordinate": 3.7881741523742676
+        },
+        "32": {
+          "per_key": [
+            1778,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            29,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1164,
+            1792
+          ],
+          "drift_per_coordinate": 15.009696006774902
+        },
+        "128": {
+          "per_key": [
+            280,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            2,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1692,
+            1792
+          ],
+          "drift_per_coordinate": 31.33136749267578
+        }
+      }
+    },
+    {
+      "seed": 102,
+      "slots": 16,
+      "mode": "hadamard",
+      "temperature": 0.12,
+      "metrics": {
+        "0": {
+          "per_key": [
+            3434,
+            4096
+          ],
+          "exact_state": [
+            12,
+            256
+          ],
+          "paired_query": [
+            89,
+            128
+          ],
+          "paired_query_and_preservation": [
+            2,
+            128
+          ],
+          "side_effect_rate": [
+            262,
+            1792
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            3120,
+            4096
+          ],
+          "exact_state": [
+            3,
+            256
+          ],
+          "paired_query": [
+            75,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            419,
+            1792
+          ],
+          "drift_per_coordinate": 3.2340259552001953
+        },
+        "32": {
+          "per_key": [
+            2019,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            32,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            926,
+            1792
+          ],
+          "drift_per_coordinate": 11.286535263061523
+        },
+        "128": {
+          "per_key": [
+            353,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            1,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1645,
+            1792
+          ],
+          "drift_per_coordinate": 18.17372703552246
+        }
+      }
+    },
+    {
+      "seed": 102,
+      "slots": 16,
+      "mode": "hadamard",
+      "temperature": 0.24,
+      "metrics": {
+        "0": {
+          "per_key": [
+            3434,
+            4096
+          ],
+          "exact_state": [
+            12,
+            256
+          ],
+          "paired_query": [
+            89,
+            128
+          ],
+          "paired_query_and_preservation": [
+            2,
+            128
+          ],
+          "side_effect_rate": [
+            262,
+            1792
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            2959,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            72,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            373,
+            1792
+          ],
+          "drift_per_coordinate": 4.083076477050781
+        },
+        "32": {
+          "per_key": [
+            1593,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            28,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            632,
+            1792
+          ],
+          "drift_per_coordinate": 12.426008224487305
+        },
+        "128": {
+          "per_key": [
+            208,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            0,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            757,
+            1792
+          ],
+          "drift_per_coordinate": 16.076343536376953
+        }
+      }
+    },
+    {
+      "seed": 102,
+      "slots": 16,
+      "mode": "pair",
+      "temperature": 0.0,
+      "metrics": {
+        "0": {
+          "per_key": [
+            3460,
+            4096
+          ],
+          "exact_state": [
+            8,
+            256
+          ],
+          "paired_query": [
+            89,
+            128
+          ],
+          "paired_query_and_preservation": [
+            1,
+            128
+          ],
+          "side_effect_rate": [
+            277,
+            1792
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            2946,
+            4096
+          ],
+          "exact_state": [
+            5,
+            256
+          ],
+          "paired_query": [
+            78,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            566,
+            1792
+          ],
+          "drift_per_coordinate": 5.0904541015625
+        },
+        "32": {
+          "per_key": [
+            1569,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            17,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1348,
+            1792
+          ],
+          "drift_per_coordinate": 19.55859375
+        },
+        "128": {
+          "per_key": [
+            247,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            0,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1691,
+            1792
+          ],
+          "drift_per_coordinate": 40.891357421875
+        }
+      }
+    },
+    {
+      "seed": 102,
+      "slots": 16,
+      "mode": "pair",
+      "temperature": 0.06,
+      "metrics": {
+        "0": {
+          "per_key": [
+            3460,
+            4096
+          ],
+          "exact_state": [
+            8,
+            256
+          ],
+          "paired_query": [
+            89,
+            128
+          ],
+          "paired_query_and_preservation": [
+            1,
+            128
+          ],
+          "side_effect_rate": [
+            277,
+            1792
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            3042,
+            4096
+          ],
+          "exact_state": [
+            4,
+            256
+          ],
+          "paired_query": [
+            80,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            481,
+            1792
+          ],
+          "drift_per_coordinate": 3.871250629425049
+        },
+        "32": {
+          "per_key": [
+            1800,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            28,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1163,
+            1792
+          ],
+          "drift_per_coordinate": 14.357519149780273
+        },
+        "128": {
+          "per_key": [
+            271,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            1,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1666,
+            1792
+          ],
+          "drift_per_coordinate": 30.58877944946289
+        }
+      }
+    },
+    {
+      "seed": 102,
+      "slots": 16,
+      "mode": "pair",
+      "temperature": 0.12,
+      "metrics": {
+        "0": {
+          "per_key": [
+            3460,
+            4096
+          ],
+          "exact_state": [
+            8,
+            256
+          ],
+          "paired_query": [
+            89,
+            128
+          ],
+          "paired_query_and_preservation": [
+            1,
+            128
+          ],
+          "side_effect_rate": [
+            277,
+            1792
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            3125,
+            4096
+          ],
+          "exact_state": [
+            5,
+            256
+          ],
+          "paired_query": [
+            81,
+            128
+          ],
+          "paired_query_and_preservation": [
+            1,
+            128
+          ],
+          "side_effect_rate": [
+            431,
+            1792
+          ],
+          "drift_per_coordinate": 3.3841114044189453
+        },
+        "32": {
+          "per_key": [
+            2039,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            26,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            946,
+            1792
+          ],
+          "drift_per_coordinate": 10.957432746887207
+        },
+        "128": {
+          "per_key": [
+            375,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            1,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1662,
+            1792
+          ],
+          "drift_per_coordinate": 17.954599380493164
+        }
+      }
+    },
+    {
+      "seed": 102,
+      "slots": 16,
+      "mode": "pair",
+      "temperature": 0.24,
+      "metrics": {
+        "0": {
+          "per_key": [
+            3460,
+            4096
+          ],
+          "exact_state": [
+            8,
+            256
+          ],
+          "paired_query": [
+            89,
+            128
+          ],
+          "paired_query_and_preservation": [
+            1,
+            128
+          ],
+          "side_effect_rate": [
+            277,
+            1792
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            3029,
+            4096
+          ],
+          "exact_state": [
+            1,
+            256
+          ],
+          "paired_query": [
+            80,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            359,
+            1792
+          ],
+          "drift_per_coordinate": 4.199375152587891
+        },
+        "32": {
+          "per_key": [
+            1605,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            26,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            638,
+            1792
+          ],
+          "drift_per_coordinate": 12.083730697631836
+        },
+        "128": {
+          "per_key": [
+            276,
+            4096
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            0,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            753,
+            1792
+          ],
+          "drift_per_coordinate": 15.920770645141602
+        }
+      }
+    },
+    {
+      "seed": 102,
+      "slots": 32,
+      "mode": "hadamard",
+      "temperature": 0.0,
+      "metrics": {
+        "0": {
+          "per_key": [
+            4896,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            54,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            859,
+            3840
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            3950,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            35,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1566,
+            3840
+          ],
+          "drift_per_coordinate": 12.332763671875
+        },
+        "32": {
+          "per_key": [
+            1686,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            8,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            3076,
+            3840
+          ],
+          "drift_per_coordinate": 38.74609375
+        },
+        "128": {
+          "per_key": [
+            510,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            2,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            3602,
+            3840
+          ],
+          "drift_per_coordinate": 62.520263671875
+        }
+      }
+    },
+    {
+      "seed": 102,
+      "slots": 32,
+      "mode": "hadamard",
+      "temperature": 0.06,
+      "metrics": {
+        "0": {
+          "per_key": [
+            4896,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            54,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            859,
+            3840
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            4106,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            35,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1372,
+            3840
+          ],
+          "drift_per_coordinate": 10.156800270080566
+        },
+        "32": {
+          "per_key": [
+            1999,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            10,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            2859,
+            3840
+          ],
+          "drift_per_coordinate": 31.456151962280273
+        },
+        "128": {
+          "per_key": [
+            501,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            1,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            3572,
+            3840
+          ],
+          "drift_per_coordinate": 49.23147201538086
+        }
+      }
+    },
+    {
+      "seed": 102,
+      "slots": 32,
+      "mode": "hadamard",
+      "temperature": 0.12,
+      "metrics": {
+        "0": {
+          "per_key": [
+            4896,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            54,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            859,
+            3840
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            4253,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            38,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1163,
+            3840
+          ],
+          "drift_per_coordinate": 8.680721282958984
+        },
+        "32": {
+          "per_key": [
+            2442,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            7,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            2102,
+            3840
+          ],
+          "drift_per_coordinate": 25.316022872924805
+        },
+        "128": {
+          "per_key": [
+            513,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            1,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            3476,
+            3840
+          ],
+          "drift_per_coordinate": 33.537513732910156
+        }
+      }
+    },
+    {
+      "seed": 102,
+      "slots": 32,
+      "mode": "hadamard",
+      "temperature": 0.24,
+      "metrics": {
+        "0": {
+          "per_key": [
+            4896,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            54,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            859,
+            3840
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            4365,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            42,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            986,
+            3840
+          ],
+          "drift_per_coordinate": 7.768556594848633
+        },
+        "32": {
+          "per_key": [
+            2840,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            23,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1365,
+            3840
+          ],
+          "drift_per_coordinate": 21.665685653686523
+        },
+        "128": {
+          "per_key": [
+            591,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            1,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1383,
+            3840
+          ],
+          "drift_per_coordinate": 31.04376983642578
+        }
+      }
+    },
+    {
+      "seed": 102,
+      "slots": 32,
+      "mode": "pair",
+      "temperature": 0.0,
+      "metrics": {
+        "0": {
+          "per_key": [
+            4887,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            37,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            786,
+            3840
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            3890,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            27,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1497,
+            3840
+          ],
+          "drift_per_coordinate": 11.77001953125
+        },
+        "32": {
+          "per_key": [
+            1752,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            3,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            3088,
+            3840
+          ],
+          "drift_per_coordinate": 38.5693359375
+        },
+        "128": {
+          "per_key": [
+            502,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            1,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            3598,
+            3840
+          ],
+          "drift_per_coordinate": 63.0194091796875
+        }
+      }
+    },
+    {
+      "seed": 102,
+      "slots": 32,
+      "mode": "pair",
+      "temperature": 0.06,
+      "metrics": {
+        "0": {
+          "per_key": [
+            4887,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            37,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            786,
+            3840
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            3996,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            27,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1294,
+            3840
+          ],
+          "drift_per_coordinate": 10.10983943939209
+        },
+        "32": {
+          "per_key": [
+            2066,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            9,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            2747,
+            3840
+          ],
+          "drift_per_coordinate": 31.53247833251953
+        },
+        "128": {
+          "per_key": [
+            498,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            1,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            3571,
+            3840
+          ],
+          "drift_per_coordinate": 49.45750045776367
+        }
+      }
+    },
+    {
+      "seed": 102,
+      "slots": 32,
+      "mode": "pair",
+      "temperature": 0.12,
+      "metrics": {
+        "0": {
+          "per_key": [
+            4887,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            37,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            786,
+            3840
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            4137,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            29,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1127,
+            3840
+          ],
+          "drift_per_coordinate": 8.726303100585938
+        },
+        "32": {
+          "per_key": [
+            2404,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            11,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            2148,
+            3840
+          ],
+          "drift_per_coordinate": 25.69318389892578
+        },
+        "128": {
+          "per_key": [
+            596,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            0,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            3517,
+            3840
+          ],
+          "drift_per_coordinate": 33.88270568847656
+        }
+      }
+    },
+    {
+      "seed": 102,
+      "slots": 32,
+      "mode": "pair",
+      "temperature": 0.24,
+      "metrics": {
+        "0": {
+          "per_key": [
+            4887,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            37,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            786,
+            3840
+          ],
+          "drift_per_coordinate": 0.0
+        },
+        "8": {
+          "per_key": [
+            4270,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            30,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            985,
+            3840
+          ],
+          "drift_per_coordinate": 7.785155296325684
+        },
+        "32": {
+          "per_key": [
+            2767,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            19,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1315,
+            3840
+          ],
+          "drift_per_coordinate": 22.142641067504883
+        },
+        "128": {
+          "per_key": [
+            655,
+            8192
+          ],
+          "exact_state": [
+            0,
+            256
+          ],
+          "paired_query": [
+            0,
+            128
+          ],
+          "paired_query_and_preservation": [
+            0,
+            128
+          ],
+          "side_effect_rate": [
+            1412,
+            3840
+          ],
+          "drift_per_coordinate": 31.844308853149414
+        }
+      }
+    }
+  ]
+}

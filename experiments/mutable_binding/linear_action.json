@@ -1,0 +1,247 @@
+{
+  "slots": 16,
+  "alphabet": 17,
+  "exact_dimension": 256,
+  "runs": [
+    {
+      "seed": 200,
+      "width": 64,
+      "mode": "pair",
+      "span_rank": 64,
+      "relative_target_error": 0.7303122527231396,
+      "relative_collateral_change": 0.435281023929704
+    },
+    {
+      "seed": 200,
+      "width": 64,
+      "mode": "hadamard",
+      "span_rank": 64,
+      "relative_target_error": 0.7339512693296337,
+      "relative_collateral_change": 0.4335137889983574
+    },
+    {
+      "seed": 200,
+      "width": 128,
+      "mode": "pair",
+      "span_rank": 128,
+      "relative_target_error": 0.5096682759703502,
+      "relative_collateral_change": 0.4832231492547062
+    },
+    {
+      "seed": 200,
+      "width": 128,
+      "mode": "hadamard",
+      "span_rank": 128,
+      "relative_target_error": 0.48088193047949507,
+      "relative_collateral_change": 0.48241128537843636
+    },
+    {
+      "seed": 200,
+      "width": 192,
+      "mode": "pair",
+      "span_rank": 192,
+      "relative_target_error": 0.26525594813359776,
+      "relative_collateral_change": 0.4071865411425292
+    },
+    {
+      "seed": 200,
+      "width": 192,
+      "mode": "hadamard",
+      "span_rank": 192,
+      "relative_target_error": 0.2572546408221918,
+      "relative_collateral_change": 0.40976572668550804
+    },
+    {
+      "seed": 200,
+      "width": 256,
+      "mode": "pair",
+      "span_rank": 256,
+      "relative_target_error": 2.013960571779454e-14,
+      "relative_collateral_change": 5.731764241239279e-14
+    },
+    {
+      "seed": 200,
+      "width": 256,
+      "mode": "hadamard",
+      "span_rank": 256,
+      "relative_target_error": 3.76685775525301e-14,
+      "relative_collateral_change": 9.869041409745429e-14
+    },
+    {
+      "seed": 200,
+      "width": 320,
+      "mode": "pair",
+      "span_rank": 256,
+      "relative_target_error": 1.629581536338788e-15,
+      "relative_collateral_change": 4.663490833259287e-15
+    },
+    {
+      "seed": 200,
+      "width": 320,
+      "mode": "hadamard",
+      "span_rank": 256,
+      "relative_target_error": 1.4904666624405774e-15,
+      "relative_collateral_change": 4.6111312332356316e-15
+    },
+    {
+      "seed": 201,
+      "width": 64,
+      "mode": "pair",
+      "span_rank": 64,
+      "relative_target_error": 0.7258904158311603,
+      "relative_collateral_change": 0.4344941654379486
+    },
+    {
+      "seed": 201,
+      "width": 64,
+      "mode": "hadamard",
+      "span_rank": 64,
+      "relative_target_error": 0.7287459673469624,
+      "relative_collateral_change": 0.43710473635595726
+    },
+    {
+      "seed": 201,
+      "width": 128,
+      "mode": "pair",
+      "span_rank": 128,
+      "relative_target_error": 0.5139941145540992,
+      "relative_collateral_change": 0.4861152090061229
+    },
+    {
+      "seed": 201,
+      "width": 128,
+      "mode": "hadamard",
+      "span_rank": 128,
+      "relative_target_error": 0.506259388759564,
+      "relative_collateral_change": 0.4860939757294188
+    },
+    {
+      "seed": 201,
+      "width": 192,
+      "mode": "pair",
+      "span_rank": 192,
+      "relative_target_error": 0.25485438873847044,
+      "relative_collateral_change": 0.4106645806981633
+    },
+    {
+      "seed": 201,
+      "width": 192,
+      "mode": "hadamard",
+      "span_rank": 192,
+      "relative_target_error": 0.2524192269727447,
+      "relative_collateral_change": 0.40738690891570595
+    },
+    {
+      "seed": 201,
+      "width": 256,
+      "mode": "pair",
+      "span_rank": 256,
+      "relative_target_error": 2.3853322606547024e-14,
+      "relative_collateral_change": 5.693398217391233e-14
+    },
+    {
+      "seed": 201,
+      "width": 256,
+      "mode": "hadamard",
+      "span_rank": 256,
+      "relative_target_error": 1.0447072777619226e-14,
+      "relative_collateral_change": 3.11870793544599e-14
+    },
+    {
+      "seed": 201,
+      "width": 320,
+      "mode": "pair",
+      "span_rank": 256,
+      "relative_target_error": 1.3624744325291607e-15,
+      "relative_collateral_change": 4.22014535868278e-15
+    },
+    {
+      "seed": 201,
+      "width": 320,
+      "mode": "hadamard",
+      "span_rank": 256,
+      "relative_target_error": 1.4936451501629102e-15,
+      "relative_collateral_change": 4.3863575345967716e-15
+    },
+    {
+      "seed": 202,
+      "width": 64,
+      "mode": "pair",
+      "span_rank": 64,
+      "relative_target_error": 0.7442268158226383,
+      "relative_collateral_change": 0.43047514272856374
+    },
+    {
+      "seed": 202,
+      "width": 64,
+      "mode": "hadamard",
+      "span_rank": 64,
+      "relative_target_error": 0.7179117384632665,
+      "relative_collateral_change": 0.43723460374838535
+    },
+    {
+      "seed": 202,
+      "width": 128,
+      "mode": "pair",
+      "span_rank": 128,
+      "relative_target_error": 0.5280511563112659,
+      "relative_collateral_change": 0.48590690150479005
+    },
+    {
+      "seed": 202,
+      "width": 128,
+      "mode": "hadamard",
+      "span_rank": 128,
+      "relative_target_error": 0.5142745691512761,
+      "relative_collateral_change": 0.4851159535600468
+    },
+    {
+      "seed": 202,
+      "width": 192,
+      "mode": "pair",
+      "span_rank": 192,
+      "relative_target_error": 0.2582236337613018,
+      "relative_collateral_change": 0.41104861249267016
+    },
+    {
+      "seed": 202,
+      "width": 192,
+      "mode": "hadamard",
+      "span_rank": 192,
+      "relative_target_error": 0.2518174224663985,
+      "relative_collateral_change": 0.4077230973107401
+    },
+    {
+      "seed": 202,
+      "width": 256,
+      "mode": "pair",
+      "span_rank": 256,
+      "relative_target_error": 8.697654159057293e-14,
+      "relative_collateral_change": 2.95418663825477e-13
+    },
+    {
+      "seed": 202,
+      "width": 256,
+      "mode": "hadamard",
+      "span_rank": 256,
+      "relative_target_error": 9.213784286832647e-15,
+      "relative_collateral_change": 2.187202092278723e-14
+    },
+    {
+      "seed": 202,
+      "width": 320,
+      "mode": "pair",
+      "span_rank": 256,
+      "relative_target_error": 1.4800561390271755e-15,
+      "relative_collateral_change": 4.4639710403577276e-15
+    },
+    {
+      "seed": 202,
+      "width": 320,
+      "mode": "hadamard",
+      "span_rank": 256,
+      "relative_target_error": 1.5499267449411586e-15,
+      "relative_collateral_change": 4.284581134191645e-15
+    }
+  ]
+}

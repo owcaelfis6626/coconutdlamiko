@@ -1,0 +1,1379 @@
+{
+  "model": "EleutherAI/pythia-31m",
+  "revision": "e556ace21b489575e94e9d50b6dad2fcc7419679",
+  "epochs": 5,
+  "training_prompts": 27852,
+  "training_tokens_per_epoch": 382889,
+  "order_balanced": true,
+  "pointer": true,
+  "syntax_diverse": false,
+  "clause_diverse": false,
+  "training_seed": 20261213,
+  "operand_diverse": false,
+  "parser": {
+    "seen_forms": {
+      "total": 6964,
+      "exact": 6964,
+      "fields": [
+        6964,
+        6964,
+        6964
+      ],
+      "by_form": [
+        1741,
+        1741,
+        1741,
+        1741
+      ],
+      "out_of_domain": 0
+    },
+    "new_forms": {
+      "total": 3482,
+      "exact": 1974,
+      "fields": [
+        3482,
+        1974,
+        1974
+      ],
+      "by_form": [
+        1741,
+        233
+      ],
+      "out_of_domain": 0
+    },
+    "challenge_forms": {
+      "total": 10446,
+      "exact": 9668,
+      "fields": [
+        10446,
+        9668,
+        9668
+      ],
+      "by_form": [
+        1741,
+        982,
+        1741,
+        1722,
+        1741,
+        1741
+      ],
+      "out_of_domain": 0
+    }
+  },
+  "runs": [
+    {
+      "seed": 218,
+      "split": "seen_forms",
+      "oracle": {
+        "0": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 0
+        },
+        "8": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 123104
+        },
+        "32": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 490304
+        },
+        "128": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 1964672
+        }
+      },
+      "packed": {
+        "0": [
+          64,
+          64
+        ],
+        "8": [
+          64,
+          64
+        ],
+        "32": [
+          64,
+          64
+        ],
+        "128": [
+          64,
+          64
+        ]
+      },
+      "hybrid": {
+        "0": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 0
+        },
+        "8": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 123104
+        },
+        "32": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 490304
+        },
+        "128": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 1964672
+        }
+      }
+    },
+    {
+      "seed": 218,
+      "split": "new_forms",
+      "oracle": {
+        "0": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 0
+        },
+        "8": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 123104
+        },
+        "32": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 490304
+        },
+        "128": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 1964672
+        }
+      },
+      "packed": {
+        "0": [
+          64,
+          64
+        ],
+        "8": [
+          58,
+          64
+        ],
+        "32": [
+          41,
+          64
+        ],
+        "128": [
+          13,
+          64
+        ]
+      },
+      "hybrid": {
+        "0": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 0
+        },
+        "8": {
+          "paired_query": [
+            58,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            2,
+            64
+          ],
+          "scored_key_reads": 124000
+        },
+        "32": {
+          "paired_query": [
+            41,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            0,
+            64
+          ],
+          "scored_key_reads": 493024
+        },
+        "128": {
+          "paired_query": [
+            12,
+            64
+          ],
+          "certified_pairs": [
+            62,
+            64
+          ],
+          "paired_exact_state": [
+            0,
+            64
+          ],
+          "scored_key_reads": 1986272
+        }
+      }
+    },
+    {
+      "seed": 218,
+      "split": "challenge_forms",
+      "oracle": {
+        "0": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 0
+        },
+        "8": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 123104
+        },
+        "32": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 490304
+        },
+        "128": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 1964672
+        }
+      },
+      "packed": {
+        "0": [
+          64,
+          64
+        ],
+        "8": [
+          63,
+          64
+        ],
+        "32": [
+          61,
+          64
+        ],
+        "128": [
+          48,
+          64
+        ]
+      },
+      "hybrid": {
+        "0": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 0
+        },
+        "8": {
+          "paired_query": [
+            63,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            31,
+            64
+          ],
+          "scored_key_reads": 123200
+        },
+        "32": {
+          "paired_query": [
+            61,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            3,
+            64
+          ],
+          "scored_key_reads": 493504
+        },
+        "128": {
+          "paired_query": [
+            48,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            0,
+            64
+          ],
+          "scored_key_reads": 1976352
+        }
+      }
+    },
+    {
+      "seed": 219,
+      "split": "seen_forms",
+      "oracle": {
+        "0": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 0
+        },
+        "8": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 124544
+        },
+        "32": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 502464
+        },
+        "128": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 1988672
+        }
+      },
+      "packed": {
+        "0": [
+          64,
+          64
+        ],
+        "8": [
+          64,
+          64
+        ],
+        "32": [
+          64,
+          64
+        ],
+        "128": [
+          64,
+          64
+        ]
+      },
+      "hybrid": {
+        "0": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 0
+        },
+        "8": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 124544
+        },
+        "32": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 502464
+        },
+        "128": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 1988672
+        }
+      }
+    },
+    {
+      "seed": 219,
+      "split": "new_forms",
+      "oracle": {
+        "0": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 0
+        },
+        "8": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 124544
+        },
+        "32": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 502464
+        },
+        "128": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 1988672
+        }
+      },
+      "packed": {
+        "0": [
+          64,
+          64
+        ],
+        "8": [
+          59,
+          64
+        ],
+        "32": [
+          39,
+          64
+        ],
+        "128": [
+          13,
+          64
+        ]
+      },
+      "hybrid": {
+        "0": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 0
+        },
+        "8": {
+          "paired_query": [
+            59,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            2,
+            64
+          ],
+          "scored_key_reads": 124256
+        },
+        "32": {
+          "paired_query": [
+            39,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            0,
+            64
+          ],
+          "scored_key_reads": 500416
+        },
+        "128": {
+          "paired_query": [
+            13,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            0,
+            64
+          ],
+          "scored_key_reads": 2023200
+        }
+      }
+    },
+    {
+      "seed": 219,
+      "split": "challenge_forms",
+      "oracle": {
+        "0": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 0
+        },
+        "8": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 124544
+        },
+        "32": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 502464
+        },
+        "128": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 1988672
+        }
+      },
+      "packed": {
+        "0": [
+          64,
+          64
+        ],
+        "8": [
+          61,
+          64
+        ],
+        "32": [
+          58,
+          64
+        ],
+        "128": [
+          51,
+          64
+        ]
+      },
+      "hybrid": {
+        "0": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 0
+        },
+        "8": {
+          "paired_query": [
+            61,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            31,
+            64
+          ],
+          "scored_key_reads": 123776
+        },
+        "32": {
+          "paired_query": [
+            58,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            5,
+            64
+          ],
+          "scored_key_reads": 501824
+        },
+        "128": {
+          "paired_query": [
+            50,
+            64
+          ],
+          "certified_pairs": [
+            63,
+            64
+          ],
+          "paired_exact_state": [
+            0,
+            64
+          ],
+          "scored_key_reads": 1966048
+        }
+      }
+    },
+    {
+      "seed": 220,
+      "split": "seen_forms",
+      "oracle": {
+        "0": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 0
+        },
+        "8": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 121856
+        },
+        "32": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 490336
+        },
+        "128": {
+          "paired_query": [
+            62,
+            64
+          ],
+          "certified_pairs": [
+            62,
+            64
+          ],
+          "paired_exact_state": [
+            62,
+            64
+          ],
+          "scored_key_reads": 1983808
+        }
+      },
+      "packed": {
+        "0": [
+          64,
+          64
+        ],
+        "8": [
+          64,
+          64
+        ],
+        "32": [
+          64,
+          64
+        ],
+        "128": [
+          64,
+          64
+        ]
+      },
+      "hybrid": {
+        "0": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 0
+        },
+        "8": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 121856
+        },
+        "32": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 490336
+        },
+        "128": {
+          "paired_query": [
+            62,
+            64
+          ],
+          "certified_pairs": [
+            62,
+            64
+          ],
+          "paired_exact_state": [
+            62,
+            64
+          ],
+          "scored_key_reads": 1983808
+        }
+      }
+    },
+    {
+      "seed": 220,
+      "split": "new_forms",
+      "oracle": {
+        "0": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 0
+        },
+        "8": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 121856
+        },
+        "32": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 490336
+        },
+        "128": {
+          "paired_query": [
+            62,
+            64
+          ],
+          "certified_pairs": [
+            62,
+            64
+          ],
+          "paired_exact_state": [
+            62,
+            64
+          ],
+          "scored_key_reads": 1983808
+        }
+      },
+      "packed": {
+        "0": [
+          64,
+          64
+        ],
+        "8": [
+          59,
+          64
+        ],
+        "32": [
+          42,
+          64
+        ],
+        "128": [
+          12,
+          64
+        ]
+      },
+      "hybrid": {
+        "0": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 0
+        },
+        "8": {
+          "paired_query": [
+            59,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            0,
+            64
+          ],
+          "scored_key_reads": 121888
+        },
+        "32": {
+          "paired_query": [
+            42,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            0,
+            64
+          ],
+          "scored_key_reads": 492768
+        },
+        "128": {
+          "paired_query": [
+            12,
+            64
+          ],
+          "certified_pairs": [
+            62,
+            64
+          ],
+          "paired_exact_state": [
+            0,
+            64
+          ],
+          "scored_key_reads": 1969888
+        }
+      }
+    },
+    {
+      "seed": 220,
+      "split": "challenge_forms",
+      "oracle": {
+        "0": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 0
+        },
+        "8": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 121856
+        },
+        "32": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 490336
+        },
+        "128": {
+          "paired_query": [
+            62,
+            64
+          ],
+          "certified_pairs": [
+            62,
+            64
+          ],
+          "paired_exact_state": [
+            62,
+            64
+          ],
+          "scored_key_reads": 1983808
+        }
+      },
+      "packed": {
+        "0": [
+          64,
+          64
+        ],
+        "8": [
+          62,
+          64
+        ],
+        "32": [
+          57,
+          64
+        ],
+        "128": [
+          46,
+          64
+        ]
+      },
+      "hybrid": {
+        "0": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            64,
+            64
+          ],
+          "scored_key_reads": 0
+        },
+        "8": {
+          "paired_query": [
+            62,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            37,
+            64
+          ],
+          "scored_key_reads": 121440
+        },
+        "32": {
+          "paired_query": [
+            57,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            3,
+            64
+          ],
+          "scored_key_reads": 490016
+        },
+        "128": {
+          "paired_query": [
+            46,
+            64
+          ],
+          "certified_pairs": [
+            64,
+            64
+          ],
+          "paired_exact_state": [
+            0,
+            64
+          ],
+          "scored_key_reads": 2017888
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+Poczatek: Start.
+Lodz -> Wroclaw (+1 zl).
+Gdynia -> Torun (+5 zl).
+Start -> Lodz (+6 zl).
+Krakow -> Gdansk (+3 zl).
+Start -> Krakow (+2 zl).

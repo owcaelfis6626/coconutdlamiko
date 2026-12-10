@@ -1,0 +1,142 @@
+{
+  "width": 128,
+  "slots": 32,
+  "alphabet": 17,
+  "runs": [
+    {
+      "seed": 209,
+      "corruptions": 4,
+      "amplitude": 8,
+      "fallback_trim_after": 5,
+      "log2_failure_bound": -75.43593657872985,
+      "metrics": {
+        "0": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "live_histories": 128,
+          "fallback_attempts": 0,
+          "fallback_recoveries": 0
+        },
+        "8": {
+          "paired_query": [
+            63,
+            64
+          ],
+          "live_histories": 127,
+          "fallback_attempts": 1,
+          "fallback_recoveries": 0
+        },
+        "32": {
+          "paired_query": [
+            61,
+            64
+          ],
+          "live_histories": 124,
+          "fallback_attempts": 4,
+          "fallback_recoveries": 0
+        },
+        "128": {
+          "paired_query": [
+            53,
+            64
+          ],
+          "live_histories": 114,
+          "fallback_attempts": 35,
+          "fallback_recoveries": 21
+        }
+      }
+    },
+    {
+      "seed": 210,
+      "corruptions": 4,
+      "amplitude": 8,
+      "fallback_trim_after": 5,
+      "log2_failure_bound": -75.43593657872985,
+      "metrics": {
+        "0": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "live_histories": 128,
+          "fallback_attempts": 0,
+          "fallback_recoveries": 0
+        },
+        "8": {
+          "paired_query": [
+            62,
+            64
+          ],
+          "live_histories": 126,
+          "fallback_attempts": 3,
+          "fallback_recoveries": 1
+        },
+        "32": {
+          "paired_query": [
+            60,
+            64
+          ],
+          "live_histories": 124,
+          "fallback_attempts": 9,
+          "fallback_recoveries": 5
+        },
+        "128": {
+          "paired_query": [
+            55,
+            64
+          ],
+          "live_histories": 117,
+          "fallback_attempts": 26,
+          "fallback_recoveries": 15
+        }
+      }
+    },
+    {
+      "seed": 211,
+      "corruptions": 4,
+      "amplitude": 8,
+      "fallback_trim_after": 5,
+      "log2_failure_bound": -75.43593657872985,
+      "metrics": {
+        "0": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "live_histories": 128,
+          "fallback_attempts": 0,
+          "fallback_recoveries": 0
+        },
+        "8": {
+          "paired_query": [
+            62,
+            64
+          ],
+          "live_histories": 126,
+          "fallback_attempts": 2,
+          "fallback_recoveries": 0
+        },
+        "32": {
+          "paired_query": [
+            60,
+            64
+          ],
+          "live_histories": 124,
+          "fallback_attempts": 8,
+          "fallback_recoveries": 4
+        },
+        "128": {
+          "paired_query": [
+            55,
+            64
+          ],
+          "live_histories": 118,
+          "fallback_attempts": 23,
+          "fallback_recoveries": 13
+        }
+      }
+    }
+  ]
+}

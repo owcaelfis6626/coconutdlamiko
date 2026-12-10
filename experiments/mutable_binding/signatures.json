@@ -1,0 +1,848 @@
+{
+  "width": 128,
+  "slots": 32,
+  "rounds": 12,
+  "count": 128,
+  "runs": [
+    {
+      "seed": 200,
+      "bits": 0,
+      "shared": 128,
+      "log2_collision_bound": -115.91253715874903,
+      "cpu_seconds": 16.920696360990405,
+      "dense_projection_macs": 17197015040,
+      "metrics": {
+        "0": {
+          "paired_query": [
+            128,
+            128
+          ],
+          "certified_pairs": [
+            128,
+            128
+          ],
+          "paired_exact_state": [
+            128,
+            128
+          ],
+          "scored_key_reads": 0
+        },
+        "8": {
+          "paired_query": [
+            128,
+            128
+          ],
+          "certified_pairs": [
+            128,
+            128
+          ],
+          "paired_exact_state": [
+            128,
+            128
+          ],
+          "scored_key_reads": 250784
+        },
+        "32": {
+          "paired_query": [
+            127,
+            128
+          ],
+          "certified_pairs": [
+            127,
+            128
+          ],
+          "paired_exact_state": [
+            127,
+            128
+          ],
+          "scored_key_reads": 991424
+        },
+        "128": {
+          "paired_query": [
+            126,
+            128
+          ],
+          "certified_pairs": [
+            126,
+            128
+          ],
+          "paired_exact_state": [
+            126,
+            128
+          ],
+          "scored_key_reads": 3951520
+        }
+      }
+    },
+    {
+      "seed": 200,
+      "bits": 1,
+      "shared": 96,
+      "log2_collision_bound": -84.99873917736545,
+      "cpu_seconds": 11.049295573000563,
+      "dense_projection_macs": 13037826048,
+      "metrics": {
+        "0": {
+          "paired_query": [
+            128,
+            128
+          ],
+          "certified_pairs": [
+            128,
+            128
+          ],
+          "paired_exact_state": [
+            128,
+            128
+          ],
+          "scored_key_reads": 0
+        },
+        "8": {
+          "paired_query": [
+            128,
+            128
+          ],
+          "certified_pairs": [
+            128,
+            128
+          ],
+          "paired_exact_state": [
+            128,
+            128
+          ],
+          "scored_key_reads": 252480
+        },
+        "32": {
+          "paired_query": [
+            128,
+            128
+          ],
+          "certified_pairs": [
+            128,
+            128
+          ],
+          "paired_exact_state": [
+            128,
+            128
+          ],
+          "scored_key_reads": 1007680
+        },
+        "128": {
+          "paired_query": [
+            125,
+            128
+          ],
+          "certified_pairs": [
+            125,
+            128
+          ],
+          "paired_exact_state": [
+            125,
+            128
+          ],
+          "scored_key_reads": 3994432
+        }
+      }
+    },
+    {
+      "seed": 200,
+      "bits": 2,
+      "shared": 64,
+      "log2_collision_bound": -26.111496996101565,
+      "cpu_seconds": 6.878651990991784,
+      "dense_projection_macs": 8797794304,
+      "metrics": {
+        "0": {
+          "paired_query": [
+            128,
+            128
+          ],
+          "certified_pairs": [
+            128,
+            128
+          ],
+          "paired_exact_state": [
+            128,
+            128
+          ],
+          "scored_key_reads": 0
+        },
+        "8": {
+          "paired_query": [
+            127,
+            128
+          ],
+          "certified_pairs": [
+            127,
+            128
+          ],
+          "paired_exact_state": [
+            127,
+            128
+          ],
+          "scored_key_reads": 265024
+        },
+        "32": {
+          "paired_query": [
+            123,
+            128
+          ],
+          "certified_pairs": [
+            123,
+            128
+          ],
+          "paired_exact_state": [
+            123,
+            128
+          ],
+          "scored_key_reads": 1041984
+        },
+        "128": {
+          "paired_query": [
+            109,
+            128
+          ],
+          "certified_pairs": [
+            109,
+            128
+          ],
+          "paired_exact_state": [
+            109,
+            128
+          ],
+          "scored_key_reads": 4043104
+        }
+      }
+    },
+    {
+      "seed": 200,
+      "bits": 3,
+      "shared": 32,
+      "log2_collision_bound": 0.0,
+      "cpu_seconds": 3.0223570779780857,
+      "dense_projection_macs": 3300696064,
+      "metrics": {
+        "0": {
+          "paired_query": [
+            125,
+            128
+          ],
+          "certified_pairs": [
+            125,
+            128
+          ],
+          "paired_exact_state": [
+            125,
+            128
+          ],
+          "scored_key_reads": 0
+        },
+        "8": {
+          "paired_query": [
+            112,
+            128
+          ],
+          "certified_pairs": [
+            112,
+            128
+          ],
+          "paired_exact_state": [
+            112,
+            128
+          ],
+          "scored_key_reads": 276960
+        },
+        "32": {
+          "paired_query": [
+            84,
+            128
+          ],
+          "certified_pairs": [
+            84,
+            128
+          ],
+          "paired_exact_state": [
+            84,
+            128
+          ],
+          "scored_key_reads": 1020672
+        },
+        "128": {
+          "paired_query": [
+            31,
+            128
+          ],
+          "certified_pairs": [
+            31,
+            128
+          ],
+          "paired_exact_state": [
+            31,
+            128
+          ],
+          "scored_key_reads": 3033728
+        }
+      }
+    },
+    {
+      "seed": 201,
+      "bits": 0,
+      "shared": 128,
+      "log2_collision_bound": -115.91253715874903,
+      "cpu_seconds": 16.80294731000322,
+      "dense_projection_macs": 17284751360,
+      "metrics": {
+        "0": {
+          "paired_query": [
+            128,
+            128
+          ],
+          "certified_pairs": [
+            128,
+            128
+          ],
+          "paired_exact_state": [
+            128,
+            128
+          ],
+          "scored_key_reads": 0
+        },
+        "8": {
+          "paired_query": [
+            128,
+            128
+          ],
+          "certified_pairs": [
+            128,
+            128
+          ],
+          "paired_exact_state": [
+            128,
+            128
+          ],
+          "scored_key_reads": 246656
+        },
+        "32": {
+          "paired_query": [
+            127,
+            128
+          ],
+          "certified_pairs": [
+            127,
+            128
+          ],
+          "paired_exact_state": [
+            127,
+            128
+          ],
+          "scored_key_reads": 995616
+        },
+        "128": {
+          "paired_query": [
+            125,
+            128
+          ],
+          "certified_pairs": [
+            125,
+            128
+          ],
+          "paired_exact_state": [
+            125,
+            128
+          ],
+          "scored_key_reads": 3971680
+        }
+      }
+    },
+    {
+      "seed": 201,
+      "bits": 1,
+      "shared": 96,
+      "log2_collision_bound": -84.99873917736545,
+      "cpu_seconds": 11.250428906001616,
+      "dense_projection_macs": 13167759360,
+      "metrics": {
+        "0": {
+          "paired_query": [
+            128,
+            128
+          ],
+          "certified_pairs": [
+            128,
+            128
+          ],
+          "paired_exact_state": [
+            128,
+            128
+          ],
+          "scored_key_reads": 0
+        },
+        "8": {
+          "paired_query": [
+            127,
+            128
+          ],
+          "certified_pairs": [
+            127,
+            128
+          ],
+          "paired_exact_state": [
+            127,
+            128
+          ],
+          "scored_key_reads": 257024
+        },
+        "32": {
+          "paired_query": [
+            125,
+            128
+          ],
+          "certified_pairs": [
+            125,
+            128
+          ],
+          "paired_exact_state": [
+            125,
+            128
+          ],
+          "scored_key_reads": 1033280
+        },
+        "128": {
+          "paired_query": [
+            121,
+            128
+          ],
+          "certified_pairs": [
+            121,
+            128
+          ],
+          "paired_exact_state": [
+            121,
+            128
+          ],
+          "scored_key_reads": 4034240
+        }
+      }
+    },
+    {
+      "seed": 201,
+      "bits": 2,
+      "shared": 64,
+      "log2_collision_bound": -26.111496996101565,
+      "cpu_seconds": 6.809894584002905,
+      "dense_projection_macs": 8767434752,
+      "metrics": {
+        "0": {
+          "paired_query": [
+            128,
+            128
+          ],
+          "certified_pairs": [
+            128,
+            128
+          ],
+          "paired_exact_state": [
+            128,
+            128
+          ],
+          "scored_key_reads": 0
+        },
+        "8": {
+          "paired_query": [
+            127,
+            128
+          ],
+          "certified_pairs": [
+            127,
+            128
+          ],
+          "paired_exact_state": [
+            127,
+            128
+          ],
+          "scored_key_reads": 257248
+        },
+        "32": {
+          "paired_query": [
+            121,
+            128
+          ],
+          "certified_pairs": [
+            121,
+            128
+          ],
+          "paired_exact_state": [
+            121,
+            128
+          ],
+          "scored_key_reads": 1043552
+        },
+        "128": {
+          "paired_query": [
+            106,
+            128
+          ],
+          "certified_pairs": [
+            106,
+            128
+          ],
+          "paired_exact_state": [
+            106,
+            128
+          ],
+          "scored_key_reads": 4029152
+        }
+      }
+    },
+    {
+      "seed": 201,
+      "bits": 3,
+      "shared": 32,
+      "log2_collision_bound": 0.0,
+      "cpu_seconds": 3.61975692800479,
+      "dense_projection_macs": 3953287168,
+      "metrics": {
+        "0": {
+          "paired_query": [
+            124,
+            128
+          ],
+          "certified_pairs": [
+            124,
+            128
+          ],
+          "paired_exact_state": [
+            124,
+            128
+          ],
+          "scored_key_reads": 0
+        },
+        "8": {
+          "paired_query": [
+            120,
+            128
+          ],
+          "certified_pairs": [
+            120,
+            128
+          ],
+          "paired_exact_state": [
+            120,
+            128
+          ],
+          "scored_key_reads": 290560
+        },
+        "32": {
+          "paired_query": [
+            105,
+            128
+          ],
+          "certified_pairs": [
+            105,
+            128
+          ],
+          "paired_exact_state": [
+            105,
+            128
+          ],
+          "scored_key_reads": 1103744
+        },
+        "128": {
+          "paired_query": [
+            57,
+            128
+          ],
+          "certified_pairs": [
+            57,
+            128
+          ],
+          "paired_exact_state": [
+            57,
+            128
+          ],
+          "scored_key_reads": 3633536
+        }
+      }
+    },
+    {
+      "seed": 202,
+      "bits": 0,
+      "shared": 128,
+      "log2_collision_bound": -115.91253715874903,
+      "cpu_seconds": 16.916963461000705,
+      "dense_projection_macs": 17177518080,
+      "metrics": {
+        "0": {
+          "paired_query": [
+            128,
+            128
+          ],
+          "certified_pairs": [
+            128,
+            128
+          ],
+          "paired_exact_state": [
+            128,
+            128
+          ],
+          "scored_key_reads": 0
+        },
+        "8": {
+          "paired_query": [
+            128,
+            128
+          ],
+          "certified_pairs": [
+            128,
+            128
+          ],
+          "paired_exact_state": [
+            128,
+            128
+          ],
+          "scored_key_reads": 253696
+        },
+        "32": {
+          "paired_query": [
+            127,
+            128
+          ],
+          "certified_pairs": [
+            127,
+            128
+          ],
+          "paired_exact_state": [
+            127,
+            128
+          ],
+          "scored_key_reads": 1007712
+        },
+        "128": {
+          "paired_query": [
+            120,
+            128
+          ],
+          "certified_pairs": [
+            120,
+            128
+          ],
+          "paired_exact_state": [
+            120,
+            128
+          ],
+          "scored_key_reads": 3947040
+        }
+      }
+    },
+    {
+      "seed": 202,
+      "bits": 1,
+      "shared": 96,
+      "log2_collision_bound": -84.99873917736545,
+      "cpu_seconds": 11.143270674016094,
+      "dense_projection_macs": 13108119552,
+      "metrics": {
+        "0": {
+          "paired_query": [
+            128,
+            128
+          ],
+          "certified_pairs": [
+            128,
+            128
+          ],
+          "paired_exact_state": [
+            128,
+            128
+          ],
+          "scored_key_reads": 0
+        },
+        "8": {
+          "paired_query": [
+            127,
+            128
+          ],
+          "certified_pairs": [
+            127,
+            128
+          ],
+          "paired_exact_state": [
+            127,
+            128
+          ],
+          "scored_key_reads": 254432
+        },
+        "32": {
+          "paired_query": [
+            127,
+            128
+          ],
+          "certified_pairs": [
+            127,
+            128
+          ],
+          "paired_exact_state": [
+            127,
+            128
+          ],
+          "scored_key_reads": 1016864
+        },
+        "128": {
+          "paired_query": [
+            116,
+            128
+          ],
+          "certified_pairs": [
+            116,
+            128
+          ],
+          "paired_exact_state": [
+            116,
+            128
+          ],
+          "scored_key_reads": 4015968
+        }
+      }
+    },
+    {
+      "seed": 202,
+      "bits": 2,
+      "shared": 64,
+      "log2_collision_bound": -26.111496996101565,
+      "cpu_seconds": 6.558953011000995,
+      "dense_projection_macs": 8374013952,
+      "metrics": {
+        "0": {
+          "paired_query": [
+            128,
+            128
+          ],
+          "certified_pairs": [
+            128,
+            128
+          ],
+          "paired_exact_state": [
+            128,
+            128
+          ],
+          "scored_key_reads": 0
+        },
+        "8": {
+          "paired_query": [
+            125,
+            128
+          ],
+          "certified_pairs": [
+            125,
+            128
+          ],
+          "paired_exact_state": [
+            125,
+            128
+          ],
+          "scored_key_reads": 264992
+        },
+        "32": {
+          "paired_query": [
+            115,
+            128
+          ],
+          "certified_pairs": [
+            115,
+            128
+          ],
+          "paired_exact_state": [
+            115,
+            128
+          ],
+          "scored_key_reads": 1038016
+        },
+        "128": {
+          "paired_query": [
+            84,
+            128
+          ],
+          "certified_pairs": [
+            84,
+            128
+          ],
+          "paired_exact_state": [
+            84,
+            128
+          ],
+          "scored_key_reads": 3848352
+        }
+      }
+    },
+    {
+      "seed": 202,
+      "bits": 3,
+      "shared": 32,
+      "log2_collision_bound": 0.0,
+      "cpu_seconds": 3.106190515012713,
+      "dense_projection_macs": 3384463360,
+      "metrics": {
+        "0": {
+          "paired_query": [
+            124,
+            128
+          ],
+          "certified_pairs": [
+            124,
+            128
+          ],
+          "paired_exact_state": [
+            124,
+            128
+          ],
+          "scored_key_reads": 0
+        },
+        "8": {
+          "paired_query": [
+            116,
+            128
+          ],
+          "certified_pairs": [
+            116,
+            128
+          ],
+          "paired_exact_state": [
+            116,
+            128
+          ],
+          "scored_key_reads": 293824
+        },
+        "32": {
+          "paired_query": [
+            83,
+            128
+          ],
+          "certified_pairs": [
+            83,
+            128
+          ],
+          "paired_exact_state": [
+            83,
+            128
+          ],
+          "scored_key_reads": 1049792
+        },
+        "128": {
+          "paired_query": [
+            40,
+            128
+          ],
+          "certified_pairs": [
+            40,
+            128
+          ],
+          "paired_exact_state": [
+            40,
+            128
+          ],
+          "scored_key_reads": 3110720
+        }
+      }
+    }
+  ]
+}

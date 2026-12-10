@@ -1,0 +1,355 @@
+{
+  "width": 128,
+  "slots": 32,
+  "alphabet": 17,
+  "runs": [
+    {
+      "seed": 215,
+      "corruptions": 4,
+      "amplitude": 8,
+      "policy": "extended",
+      "primary_rounds": 24,
+      "fallback_trim_after": null,
+      "cpu_seconds": 8.27448304000427,
+      "prior_magnitudes": [],
+      "damping": null,
+      "log2_failure_bound": -75.43593657872985,
+      "metrics": {
+        "0": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "live_histories": 128,
+          "fallback_attempts": 0,
+          "fallback_recoveries": 0,
+          "fallback_reads": 0,
+          "primary_reads": 0
+        },
+        "8": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "live_histories": 128,
+          "fallback_attempts": 0,
+          "fallback_recoveries": 0,
+          "fallback_reads": 0,
+          "primary_reads": 150304
+        },
+        "32": {
+          "paired_query": [
+            60,
+            64
+          ],
+          "live_histories": 124,
+          "fallback_attempts": 0,
+          "fallback_recoveries": 0,
+          "fallback_reads": 0,
+          "primary_reads": 601728
+        },
+        "128": {
+          "paired_query": [
+            53,
+            64
+          ],
+          "live_histories": 117,
+          "fallback_attempts": 0,
+          "fallback_recoveries": 0,
+          "fallback_reads": 0,
+          "primary_reads": 2365216
+        }
+      }
+    },
+    {
+      "seed": 215,
+      "corruptions": 4,
+      "amplitude": 10,
+      "policy": "extended",
+      "primary_rounds": 24,
+      "fallback_trim_after": null,
+      "cpu_seconds": 8.41101083200192,
+      "prior_magnitudes": [],
+      "damping": null,
+      "log2_failure_bound": -75.43593657872985,
+      "metrics": {
+        "0": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "live_histories": 128,
+          "fallback_attempts": 0,
+          "fallback_recoveries": 0,
+          "fallback_reads": 0,
+          "primary_reads": 0
+        },
+        "8": {
+          "paired_query": [
+            61,
+            64
+          ],
+          "live_histories": 125,
+          "fallback_attempts": 0,
+          "fallback_recoveries": 0,
+          "fallback_reads": 0,
+          "primary_reads": 176608
+        },
+        "32": {
+          "paired_query": [
+            50,
+            64
+          ],
+          "live_histories": 111,
+          "fallback_attempts": 0,
+          "fallback_recoveries": 0,
+          "fallback_reads": 0,
+          "primary_reads": 673600
+        },
+        "128": {
+          "paired_query": [
+            35,
+            64
+          ],
+          "live_histories": 90,
+          "fallback_attempts": 0,
+          "fallback_recoveries": 0,
+          "fallback_reads": 0,
+          "primary_reads": 2364448
+        }
+      }
+    },
+    {
+      "seed": 216,
+      "corruptions": 4,
+      "amplitude": 8,
+      "policy": "extended",
+      "primary_rounds": 24,
+      "fallback_trim_after": null,
+      "cpu_seconds": 8.324521524016745,
+      "prior_magnitudes": [],
+      "damping": null,
+      "log2_failure_bound": -75.43593657872985,
+      "metrics": {
+        "0": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "live_histories": 128,
+          "fallback_attempts": 0,
+          "fallback_recoveries": 0,
+          "fallback_reads": 0,
+          "primary_reads": 0
+        },
+        "8": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "live_histories": 128,
+          "fallback_attempts": 0,
+          "fallback_recoveries": 0,
+          "fallback_reads": 0,
+          "primary_reads": 146624
+        },
+        "32": {
+          "paired_query": [
+            63,
+            64
+          ],
+          "live_histories": 127,
+          "fallback_attempts": 0,
+          "fallback_recoveries": 0,
+          "fallback_reads": 0,
+          "primary_reads": 597248
+        },
+        "128": {
+          "paired_query": [
+            59,
+            64
+          ],
+          "live_histories": 123,
+          "fallback_attempts": 0,
+          "fallback_recoveries": 0,
+          "fallback_reads": 0,
+          "primary_reads": 2421504
+        }
+      }
+    },
+    {
+      "seed": 216,
+      "corruptions": 4,
+      "amplitude": 10,
+      "policy": "extended",
+      "primary_rounds": 24,
+      "fallback_trim_after": null,
+      "cpu_seconds": 8.709748260007473,
+      "prior_magnitudes": [],
+      "damping": null,
+      "log2_failure_bound": -75.43593657872985,
+      "metrics": {
+        "0": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "live_histories": 128,
+          "fallback_attempts": 0,
+          "fallback_recoveries": 0,
+          "fallback_reads": 0,
+          "primary_reads": 0
+        },
+        "8": {
+          "paired_query": [
+            63,
+            64
+          ],
+          "live_histories": 127,
+          "fallback_attempts": 0,
+          "fallback_recoveries": 0,
+          "fallback_reads": 0,
+          "primary_reads": 171552
+        },
+        "32": {
+          "paired_query": [
+            56,
+            64
+          ],
+          "live_histories": 118,
+          "fallback_attempts": 0,
+          "fallback_recoveries": 0,
+          "fallback_reads": 0,
+          "primary_reads": 684096
+        },
+        "128": {
+          "paired_query": [
+            29,
+            64
+          ],
+          "live_histories": 81,
+          "fallback_attempts": 0,
+          "fallback_recoveries": 0,
+          "fallback_reads": 0,
+          "primary_reads": 2475424
+        }
+      }
+    },
+    {
+      "seed": 217,
+      "corruptions": 4,
+      "amplitude": 8,
+      "policy": "extended",
+      "primary_rounds": 24,
+      "fallback_trim_after": null,
+      "cpu_seconds": 8.229753424006049,
+      "prior_magnitudes": [],
+      "damping": null,
+      "log2_failure_bound": -75.43593657872985,
+      "metrics": {
+        "0": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "live_histories": 128,
+          "fallback_attempts": 0,
+          "fallback_recoveries": 0,
+          "fallback_reads": 0,
+          "primary_reads": 0
+        },
+        "8": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "live_histories": 128,
+          "fallback_attempts": 0,
+          "fallback_recoveries": 0,
+          "fallback_reads": 0,
+          "primary_reads": 151136
+        },
+        "32": {
+          "paired_query": [
+            62,
+            64
+          ],
+          "live_histories": 126,
+          "fallback_attempts": 0,
+          "fallback_recoveries": 0,
+          "fallback_reads": 0,
+          "primary_reads": 603232
+        },
+        "128": {
+          "paired_query": [
+            57,
+            64
+          ],
+          "live_histories": 120,
+          "fallback_attempts": 0,
+          "fallback_recoveries": 0,
+          "fallback_reads": 0,
+          "primary_reads": 2340480
+        }
+      }
+    },
+    {
+      "seed": 217,
+      "corruptions": 4,
+      "amplitude": 10,
+      "policy": "extended",
+      "primary_rounds": 24,
+      "fallback_trim_after": null,
+      "cpu_seconds": 8.412127743999008,
+      "prior_magnitudes": [],
+      "damping": null,
+      "log2_failure_bound": -75.43593657872985,
+      "metrics": {
+        "0": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "live_histories": 128,
+          "fallback_attempts": 0,
+          "fallback_recoveries": 0,
+          "fallback_reads": 0,
+          "primary_reads": 0
+        },
+        "8": {
+          "paired_query": [
+            62,
+            64
+          ],
+          "live_histories": 126,
+          "fallback_attempts": 0,
+          "fallback_recoveries": 0,
+          "fallback_reads": 0,
+          "primary_reads": 177152
+        },
+        "32": {
+          "paired_query": [
+            54,
+            64
+          ],
+          "live_histories": 116,
+          "fallback_attempts": 0,
+          "fallback_recoveries": 0,
+          "fallback_reads": 0,
+          "primary_reads": 688448
+        },
+        "128": {
+          "paired_query": [
+            30,
+            64
+          ],
+          "live_histories": 87,
+          "fallback_attempts": 0,
+          "fallback_recoveries": 0,
+          "fallback_reads": 0,
+          "primary_reads": 2377760
+        }
+      }
+    }
+  ]
+}

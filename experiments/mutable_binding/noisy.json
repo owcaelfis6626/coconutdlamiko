@@ -1,0 +1,439 @@
+{
+  "width": 128,
+  "slots": 32,
+  "alphabet": 17,
+  "runs": [
+    {
+      "seed": 209,
+      "corruptions": 0,
+      "amplitude": 0,
+      "log2_failure_bound": -115.91253715874903,
+      "metrics": {
+        "0": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "live_histories": 128
+        },
+        "8": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "live_histories": 128
+        },
+        "32": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "live_histories": 128
+        },
+        "128": {
+          "paired_query": [
+            63,
+            64
+          ],
+          "live_histories": 127
+        }
+      }
+    },
+    {
+      "seed": 209,
+      "corruptions": 1,
+      "amplitude": 2,
+      "log2_failure_bound": -102.90113516886784,
+      "metrics": {
+        "0": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "live_histories": 128
+        },
+        "8": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "live_histories": 128
+        },
+        "32": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "live_histories": 128
+        },
+        "128": {
+          "paired_query": [
+            63,
+            64
+          ],
+          "live_histories": 127
+        }
+      }
+    },
+    {
+      "seed": 209,
+      "corruptions": 4,
+      "amplitude": 2,
+      "log2_failure_bound": -75.43593657872985,
+      "metrics": {
+        "0": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "live_histories": 128
+        },
+        "8": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "live_histories": 128
+        },
+        "32": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "live_histories": 128
+        },
+        "128": {
+          "paired_query": [
+            63,
+            64
+          ],
+          "live_histories": 127
+        }
+      }
+    },
+    {
+      "seed": 209,
+      "corruptions": 4,
+      "amplitude": 8,
+      "log2_failure_bound": -75.43593657872985,
+      "metrics": {
+        "0": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "live_histories": 128
+        },
+        "8": {
+          "paired_query": [
+            63,
+            64
+          ],
+          "live_histories": 127
+        },
+        "32": {
+          "paired_query": [
+            61,
+            64
+          ],
+          "live_histories": 124
+        },
+        "128": {
+          "paired_query": [
+            40,
+            64
+          ],
+          "live_histories": 97
+        }
+      }
+    },
+    {
+      "seed": 210,
+      "corruptions": 0,
+      "amplitude": 0,
+      "log2_failure_bound": -115.91253715874903,
+      "metrics": {
+        "0": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "live_histories": 128
+        },
+        "8": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "live_histories": 128
+        },
+        "32": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "live_histories": 128
+        },
+        "128": {
+          "paired_query": [
+            62,
+            64
+          ],
+          "live_histories": 125
+        }
+      }
+    },
+    {
+      "seed": 210,
+      "corruptions": 1,
+      "amplitude": 2,
+      "log2_failure_bound": -102.90113516886784,
+      "metrics": {
+        "0": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "live_histories": 128
+        },
+        "8": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "live_histories": 128
+        },
+        "32": {
+          "paired_query": [
+            63,
+            64
+          ],
+          "live_histories": 127
+        },
+        "128": {
+          "paired_query": [
+            61,
+            64
+          ],
+          "live_histories": 124
+        }
+      }
+    },
+    {
+      "seed": 210,
+      "corruptions": 4,
+      "amplitude": 2,
+      "log2_failure_bound": -75.43593657872985,
+      "metrics": {
+        "0": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "live_histories": 128
+        },
+        "8": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "live_histories": 128
+        },
+        "32": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "live_histories": 128
+        },
+        "128": {
+          "paired_query": [
+            62,
+            64
+          ],
+          "live_histories": 125
+        }
+      }
+    },
+    {
+      "seed": 210,
+      "corruptions": 4,
+      "amplitude": 8,
+      "log2_failure_bound": -75.43593657872985,
+      "metrics": {
+        "0": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "live_histories": 128
+        },
+        "8": {
+          "paired_query": [
+            61,
+            64
+          ],
+          "live_histories": 125
+        },
+        "32": {
+          "paired_query": [
+            55,
+            64
+          ],
+          "live_histories": 119
+        },
+        "128": {
+          "paired_query": [
+            45,
+            64
+          ],
+          "live_histories": 105
+        }
+      }
+    },
+    {
+      "seed": 211,
+      "corruptions": 0,
+      "amplitude": 0,
+      "log2_failure_bound": -115.91253715874903,
+      "metrics": {
+        "0": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "live_histories": 128
+        },
+        "8": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "live_histories": 128
+        },
+        "32": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "live_histories": 128
+        },
+        "128": {
+          "paired_query": [
+            63,
+            64
+          ],
+          "live_histories": 127
+        }
+      }
+    },
+    {
+      "seed": 211,
+      "corruptions": 1,
+      "amplitude": 2,
+      "log2_failure_bound": -102.90113516886784,
+      "metrics": {
+        "0": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "live_histories": 128
+        },
+        "8": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "live_histories": 128
+        },
+        "32": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "live_histories": 128
+        },
+        "128": {
+          "paired_query": [
+            63,
+            64
+          ],
+          "live_histories": 127
+        }
+      }
+    },
+    {
+      "seed": 211,
+      "corruptions": 4,
+      "amplitude": 2,
+      "log2_failure_bound": -75.43593657872985,
+      "metrics": {
+        "0": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "live_histories": 128
+        },
+        "8": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "live_histories": 128
+        },
+        "32": {
+          "paired_query": [
+            63,
+            64
+          ],
+          "live_histories": 127
+        },
+        "128": {
+          "paired_query": [
+            62,
+            64
+          ],
+          "live_histories": 126
+        }
+      }
+    },
+    {
+      "seed": 211,
+      "corruptions": 4,
+      "amplitude": 8,
+      "log2_failure_bound": -75.43593657872985,
+      "metrics": {
+        "0": {
+          "paired_query": [
+            64,
+            64
+          ],
+          "live_histories": 128
+        },
+        "8": {
+          "paired_query": [
+            62,
+            64
+          ],
+          "live_histories": 126
+        },
+        "32": {
+          "paired_query": [
+            58,
+            64
+          ],
+          "live_histories": 120
+        },
+        "128": {
+          "paired_query": [
+            48,
+            64
+          ],
+          "live_histories": 108
+        }
+      }
+    }
+  ]
+}

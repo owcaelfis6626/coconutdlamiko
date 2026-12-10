@@ -1,0 +1,131 @@
+{
+  "model": "EleutherAI/pythia-31m",
+  "revision": "e556ace21b489575e94e9d50b6dad2fcc7419679",
+  "seed": 20261215,
+  "training": "mixed",
+  "epochs": 5,
+  "training_prompts": 27852,
+  "parser": {
+    "joined": {
+      "total": 5223,
+      "exact": 5223,
+      "fields": [
+        5223,
+        5223,
+        5223
+      ],
+      "by_form": [
+        1741,
+        1741,
+        1741
+      ],
+      "fields_by_form": [
+        [
+          1741,
+          1741,
+          1741
+        ],
+        [
+          1741,
+          1741,
+          1741
+        ],
+        [
+          1741,
+          1741,
+          1741
+        ]
+      ],
+      "out_of_domain": 0
+    },
+    "split": {
+      "total": 5223,
+      "exact": 5223,
+      "fields": [
+        5223,
+        5223,
+        5223
+      ],
+      "by_form": [
+        1741,
+        1741,
+        1741
+      ],
+      "fields_by_form": [
+        [
+          1741,
+          1741,
+          1741
+        ],
+        [
+          1741,
+          1741,
+          1741
+        ],
+        [
+          1741,
+          1741,
+          1741
+        ]
+      ],
+      "out_of_domain": 0
+    },
+    "challenge": {
+      "total": 10446,
+      "exact": 7097,
+      "fields": [
+        10446,
+        7097,
+        7097
+      ],
+      "by_form": [
+        1741,
+        258,
+        1741,
+        1741,
+        383,
+        1233
+      ],
+      "fields_by_form": [
+        [
+          1741,
+          1741,
+          1741
+        ],
+        [
+          1741,
+          258,
+          258
+        ],
+        [
+          1741,
+          1741,
+          1741
+        ],
+        [
+          1741,
+          1741,
+          1741
+        ],
+        [
+          1741,
+          383,
+          383
+        ],
+        [
+          1741,
+          1233,
+          1233
+        ]
+      ],
+      "out_of_domain": 0
+    }
+  },
+  "runs": [],
+  "training_tokens_per_epoch": 467563,
+  "paired_boundary": {
+    "total": 5223,
+    "both_correct": 5223,
+    "same_prediction": 5223
+  }
+}
