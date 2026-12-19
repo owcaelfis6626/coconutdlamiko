@@ -1,0 +1,35 @@
+project: coconut
+save_path: ./checkpoints
+name: weighted-paths-b4-token-attention
+
+only_eval: False
+coconut: True
+cot: False
+no_thoughts: False
+no_cot: False
+binding: hadamard
+state_only: True
+hadamard_usage_weight: 1.0
+hadamard_usage_margin: 0.1
+
+c_thought: 1
+epochs_per_stage: 1
+max_latent_stage: 2
+pad_latent_to_max: True
+uniform_prob: 0.0
+model_id: EleutherAI/pythia-31m
+train_path: data/weighted_paths/b4/train.json
+val_path: data/weighted_paths/b4/val.json
+load_model_path: None
+
+seed: 4510
+resume: 0
+bf16: False
+batch_size_training: 8
+debug: True
+gradient_accumulation_steps: 1
+num_epochs: 1
+reset_optimizer: True
+save_only_improve: False
+lr: !!float "3e-4"
+weight_decay: 0.01

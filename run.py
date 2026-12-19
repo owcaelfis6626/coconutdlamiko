@@ -57,6 +57,15 @@ def main():
         print("Config:", config_dict)
 
     configs = Config(config_dict)
+    state_only = getattr(configs, "state_only", False)
+    hadamard_usage_weight = getattr(configs, "hadamard_usage_weight", 0.0)
+    if hadamard_usage_weight and not configs.coconut:
+        raise ValueError("Hadamard usage penalty requires Coconut")
+    if state_only and (
+        not configs.coconut or configs.cot or configs.no_cot or configs.no_thoughts
+        or configs.uniform_prob or min(configs.max_latent_stage, configs.c_thought) < 1
+    ):
+        raise ValueError("state_only requires Coconut with a fixed, positive latent stage")
     set_seed(configs.seed)
     save_dir = os.path.join(configs.save_path, configs.name)
 
@@ -153,7 +162,7 @@ def main():
             target_embedding = embeddings.weight.data[target_id] 
             embeddings.weight.data[token_id] = target_embedding
             # The input embeddings and lm heads are tied in GPT2. So the code below is not necessary
-            lm_head = model.lm_head
+            lm_head = model.get_output_embeddings()
             lm_head.weight.data[token_id] = lm_head.weight.data[target_id]
 
     if configs.no_thoughts:
@@ -164,6 +173,9 @@ def main():
         model = Coconut(
             model, latent_id, start_id, end_id, tokenizer.eos_token_id,
             binding=getattr(configs, "binding", None),
+            state_only=state_only,
+            hadamard_usage_weight=hadamard_usage_weight,
+            hadamard_usage_margin=getattr(configs, "hadamard_usage_margin", 0.1),
         )
 
     if configs.load_model_path != "None" and not loaded:
@@ -245,6 +257,9 @@ def main():
         scheduled_stage = (
             0 if (configs.cot or configs.no_cot) else epoch // configs.epochs_per_stage
         )
+        if state_only:
+            # Skip every written step, including the first training epoch.
+            scheduled_stage = configs.max_latent_stage + 1
         dataset_gen_val = get_question_latent_dataset(
             scheduled_stage,
             base_dataset_valid,

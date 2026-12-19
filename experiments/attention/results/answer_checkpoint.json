@@ -1,0 +1,19 @@
+{
+  "seed": 4513,
+  "mode": "first_bigram_hadamard",
+  "one_hop": {
+    "correct": 1968,
+    "both": 948,
+    "pairs": 1024
+  },
+  "prefix_off": {
+    "correct": 716,
+    "both": 92,
+    "pairs": 1024
+  },
+  "two_calls": {
+    "correct": 1884,
+    "both": 869,
+    "pairs": 1024
+  }
+}

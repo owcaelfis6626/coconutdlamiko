@@ -347,3 +347,6 @@ If you use this code base in your research, please cite our paper with the follo
 
 ## License
 This code is released under the MIT license (see [LICENSE](LICENSE)).
+## Hadamard binding inside attention
+
+Use `binding: first_bigram_hadamard` in a Coconut configuration to multiply adjacent token representations before attention pooling in the first layer. The [implementation study](experiments/attention/README.md), [answer-label experiment](experiments/attention/answer_curriculum.md) and [19-day research plan](experiments/attention/19_day_plan.md) include training commands, measured results and the next two-hop comparisons.

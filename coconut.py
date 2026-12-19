@@ -3,13 +3,21 @@
 
 import torch
 import torch.nn as nn
+from contextlib import ExitStack
+from math import isfinite
 from torch.nn import CrossEntropyLoss
 from collections import namedtuple
-from binding import StateBinding
+from binding import MODES, configure_binding, identity_stream
+from attention_binding import KEYED_MODES, self_attentions
+from torch.nn import functional as F
 from transformers.models.gpt2 import GPT2LMHeadModel
 
 Outputs = namedtuple("Outputs", ["loss", "inputs_embeds", "logits"])
 MAX_N_LATENT = 8
+
+
+def _plain_mix(query, value, weights, **kwargs):
+    return weights @ value
 
 
 class Coconut(nn.Module):
@@ -22,6 +30,9 @@ class Coconut(nn.Module):
         end_latent_id,
         eos_token_id,
         binding=None,
+        state_only=False,
+        hadamard_usage_weight=0.0,
+        hadamard_usage_margin=0.1,
     ):
 
         super(Coconut, self).__init__()
@@ -31,6 +42,16 @@ class Coconut(nn.Module):
         self.eos_token_id = eos_token_id
         self.start_latent_id = start_latent_id
         self.end_latent_id = end_latent_id
+        self.state_only = state_only
+        if any(not isfinite(x) or x < 0 for x in (hadamard_usage_weight, hadamard_usage_margin)):
+            raise ValueError("Hadamard usage weight and margin must be finite and nonnegative")
+        if hadamard_usage_weight and (
+            binding not in ("hadamard", "hadamard_keyed", "bigram_hadamard", "first_bigram_hadamard")
+            or not state_only
+        ):
+            raise ValueError("Hadamard usage penalty requires token Hadamard and state-only decoding")
+        self.hadamard_usage_weight = hadamard_usage_weight
+        self.hadamard_usage_margin = hadamard_usage_margin
 
         # tested with GPT2 and Llama3
         if isinstance(self.base_causallm, GPT2LMHeadModel):
@@ -38,239 +59,181 @@ class Coconut(nn.Module):
         else:
             self.embedding = self.base_causallm.get_input_embeddings()
 
-        self.binding = (
-            StateBinding(self.embedding.embedding_dim, binding) if binding else None
-        )
+        self.binding = configure_binding(self.base_causallm, binding)
+        self.identities = identity_stream(base_causallm) if binding in KEYED_MODES else None
+        if binding in MODES:
+            self.register_buffer("token_binding_mode", torch.tensor(MODES.index(binding)))
+
+    def _decode(self, decoder, source, start=0, **kwargs):
+        # Address cached positions by their original inputs as well as the new rows.
+        if self.identities is None:
+            return decoder(inputs_embeds=source[:, start:], **kwargs)
+        self.identities.append(source)
+        try:
+            return decoder(inputs_embeds=source[:, start:], **kwargs)
+        finally:
+            self.identities.clear()
+
+    def load_state_dict(self, state_dict, strict=True, assign=False):
+        # The runner also loads with strict=False. A legacy checkpoint must
+        # never silently turn into a model with fresh, zero-gated bindings.
+        if "binding.key.weight" in state_dict and self.binding is None:
+            raise ValueError("This checkpoint uses step_hadamard or step_additive")
+        if "token_binding_mode" in state_dict and (
+            not hasattr(self, "token_binding_mode")
+            or state_dict["token_binding_mode"].item() != self.token_binding_mode.item()
+        ):
+            raise ValueError("Checkpoint uses a different token binding mode")
+        return super().load_state_dict(state_dict, strict=strict, assign=assign)
 
     def forward(self, input_ids, attention_mask, labels, position_ids, **kwargs):
+        args = (input_ids, attention_mask, labels, position_ids)
+        if not (self.training and self.hadamard_usage_weight and labels is not None
+                and torch.is_grad_enabled()):
+            return self._forward(*args)
+
+        devices = [input_ids.device.index] if input_ids.is_cuda else []
+        # Replay the same dropout masks so the gap measures the intervention.
+        with torch.random.fork_rng(devices=devices), torch.no_grad():
+            baseline = self._forward(input_ids, attention_mask, None, position_ids, ablate_prefix=True)
+            targets = labels[:, -baseline.logits.size(1):][:, 1:]
+            off = self._answer_loss(baseline.logits, targets)
+            del baseline
+        result = self._forward(*args)
+        on = self._answer_loss(result.logits, targets)
+        valid = targets.ne(-100).any(dim=1)
+        penalty = (F.relu(self.hadamard_usage_margin + on - off) * valid).sum()
+        penalty = penalty / valid.sum().clamp_min(1)
+        return result._replace(loss=result.loss + self.hadamard_usage_weight * penalty)
+
+    @staticmethod
+    def _answer_loss(logits, targets):
+        losses = F.cross_entropy(logits[:, :-1].float().transpose(1, 2), targets, reduction="none")
+        return losses.sum(dim=1) / targets.ne(-100).sum(dim=1).clamp_min(1)
+
+    def _forward(self, input_ids, attention_mask, labels, position_ids, ablate_prefix=False):
+        """In state-only mode logits start at the last continuous input."""
+        positions = {}
+        for row, col in input_ids.eq(self.latent_token_id).nonzero().tolist():
+            positions.setdefault(col, []).append(row)
+        if 0 in positions:
+            raise ValueError("A thought needs a preceding token")
+        if self.state_only and (
+            not positions or any(len(rows) != len(input_ids) for rows in positions.values())
+            or max(positions) - min(positions) + 1 != len(positions)
+        ):
+            raise ValueError("State-only decoding needs an aligned block of continuous thoughts")
 
         logits = []
-
-        latent_indices = (
-            input_ids == self.latent_token_id
-        ).nonzero()  # (num_latent_tokens_in_the_batch, 2)
-
-        latent_lists = [
-            [idx[1].item() for idx in latent_indices if idx[0] == i]
-            for i in range(input_ids.shape[0])
-        ]  # bs, num_latent_tokens_in_the_instance (difference across the batch)
-
-        max_n_latents = max([len(l) for l in latent_lists])
-
-        next_compute_range = (0, input_ids.shape[1])
         inputs_embeds = self.embedding(input_ids)
-
-        if max_n_latents > 0:
-            next_compute_range = (0, latent_indices[:, 1].min().item())
-            # before the earliest latent token position
-
+        start = 0
         kv_cache = None
-
-        for pass_idx in range(max_n_latents):
-
-            if kv_cache == None:
-                # first forward pass
-                outputs = self.base_causallm(
-                    inputs_embeds=inputs_embeds[
-                        :, next_compute_range[0] : next_compute_range[1], :
-                    ],
-                    attention_mask=attention_mask[
-                        :, next_compute_range[0] : next_compute_range[1]
-                    ],
-                    position_ids=position_ids[
-                        :, next_compute_range[0] : next_compute_range[1]
-                    ],
-                    output_hidden_states=True,
+        # The strict readout never needs vocabulary logits on the graph.
+        decoder = self.base_causallm.base_model if self.state_only else self.base_causallm
+        for end in sorted(positions):
+            with ExitStack() as stack:
+                if ablate_prefix:
+                    for layer in self_attentions(self.base_causallm):
+                        binding = getattr(layer, "token_binding", None)
+                        if binding is None:
+                            continue
+                        # Keep the same attention weights, masking and dropout.
+                        binding.mix = _plain_mix
+                        stack.callback(delattr, binding, "mix")
+                outputs = self._decode(
+                    decoder, inputs_embeds[:, :end], start,
+                    attention_mask=attention_mask[:, :end],
+                    position_ids=position_ids[:, start:end],
+                    past_key_values=kv_cache,
+                    use_cache=True,
+                    output_hidden_states=not self.state_only,
                 )
-                hidden_states_offset = 0
-
+            if self.state_only:
+                hidden = outputs.last_hidden_state
             else:
-                # extract kv cache to reuse
-                past_key_values = [
-                    (
-                        k[:, :, : next_compute_range[0], :],
-                        v[:, :, : next_compute_range[0], :],
-                    )
-                    for k, v in kv_cache
-                ]
-
-                outputs = self.base_causallm(
-                    inputs_embeds=inputs_embeds[
-                        :, next_compute_range[0] : next_compute_range[1], :
-                    ],
-                    attention_mask=attention_mask[:, : next_compute_range[1]],
-                    position_ids=position_ids[
-                        :, next_compute_range[0] : next_compute_range[1]
-                    ],
-                    past_key_values=past_key_values,
-                    output_hidden_states=True,
-                )
-
-                hidden_states_offset = next_compute_range[0]
-                # when we use kv_cache for the first k tokens
-                # in `outputs.hidden_states`, [0, k) will be skipped
-                # so we need to keep this offset to correctly use the last hidden states
-
-            logits.append(outputs.logits)
-
-            next_compute_range = (
-                next_compute_range[1],
-                (
-                    input_ids.shape[1]
-                    if pass_idx + 1 >= max_n_latents
-                    else next_compute_range[1] + 1
-                ),
-            )
-
-            hidden_states = outputs.hidden_states[
-                -1
-            ]  # Get the last layer hidden states
+                logits.append(outputs.logits)
+                hidden = outputs.hidden_states[-1]
             kv_cache = outputs.past_key_values
+            rows = torch.tensor(positions[end], device=input_ids.device)
+            proposal = hidden[rows, -1]
+            if self.binding is not None:
+                previous = inputs_embeds[rows, end - 1]
+                prior = input_ids[rows, end - 1] == self.latent_token_id
+                proposal = self.binding(previous * prior[:, None], proposal)
+            cols = torch.full_like(rows, end)
+            inputs_embeds = inputs_embeds.index_put((rows, cols), proposal.to(inputs_embeds.dtype))
+            start = end
 
-            # feedback the continuous thoughts to the input_embeds
-
-            # first decide the positions to feedback
-            filling_indices = [
-                (instance_idx, mask_list[pass_idx])
-                for instance_idx, mask_list in enumerate(latent_lists)
-                if len(mask_list) > pass_idx
-            ]
-
-            # to avoid in-place operations
-            # break down inputs_embeds (bs, len, hidden_size) into a list of list of 1-d tensors
-            tensor_list = [
-                [
-                    inputs_embeds[batch_idx, pos, :]
-                    for pos in range(inputs_embeds.shape[1])
-                ]
-                for batch_idx in range(inputs_embeds.shape[0])
-            ]
-
-            if self.binding is None:
-                for batch_idx, token_idx in filling_indices:
-                    tensor_list[batch_idx][token_idx] = hidden_states[
-                        batch_idx, token_idx - 1 - hidden_states_offset, :
-                    ]
-            else:
-                rows, positions = zip(*filling_indices)
-                prior_pos = torch.tensor(positions, device=input_ids.device) - 1
-                rows = torch.tensor(rows, device=input_ids.device)
-                proposal = hidden_states[rows, prior_pos - hidden_states_offset]
-                previous = (
-                    inputs_embeds[rows, prior_pos] if pass_idx else torch.zeros_like(proposal)
-                )
-                updated = self.binding(previous, proposal)
-                for (batch_idx, token_idx), state in zip(filling_indices, updated):
-                    tensor_list[batch_idx][token_idx] = state
-
-            # assemble the new inputs_embeds
-            inputs_embeds = torch.stack(
-                [
-                    torch.stack(tensor_list[batch_idx])
-                    for batch_idx in range(inputs_embeds.shape[0])
-                ]
-            )
-
-        # final pass
-        outputs = self.base_causallm(
-            inputs_embeds=inputs_embeds[
-                :, next_compute_range[0] : next_compute_range[1], :
-            ],
-            attention_mask=attention_mask[:, : next_compute_range[1]],
-            position_ids=position_ids[:, next_compute_range[0] : next_compute_range[1]],
-            past_key_values=(
-                [
-                    (
-                        k[:, :, : next_compute_range[0], :],
-                        v[:, :, : next_compute_range[0], :],
-                    )
-                    for k, v in kv_cache
-                ]
-                if kv_cache
-                else None
-            ),
-            output_hidden_states=True,
+        if self.state_only:
+            # Drop the graph and earlier thought KV. Reset positions so even
+            # the number of prompt tokens is unavailable at the readout.
+            kv_cache = None
+            attention_mask = attention_mask[:, start:]
+            position_ids = (attention_mask.long().cumsum(1) - 1).clamp_min(0)
+            if labels is not None:
+                labels = labels[:, start:]
+        else:
+            position_ids = position_ids[:, start:]
+        outputs = self._decode(
+            self.base_causallm,
+            inputs_embeds[:, start:] if self.state_only else inputs_embeds,
+            0 if self.state_only else start,
+            attention_mask=attention_mask,
+            position_ids=position_ids,
+            past_key_values=kv_cache,
+            # Transformers 4.46 converts legacy tuples only with caching enabled.
+            use_cache=isinstance(kv_cache, tuple),
         )
-
-        logits.append(outputs.logits)
-
-        self.gen_forward_cnt += max_n_latents + 1
-
-        logits = torch.cat(logits, dim=-2)
-        shift_logits = logits[..., :-1, :].contiguous()
-        shift_labels = labels[..., 1:].contiguous()
-        loss_fct = CrossEntropyLoss()
-        loss = loss_fct(
-            shift_logits.view(-1, shift_logits.size(-1)), shift_labels.view(-1)
-        )
-
+        if not ablate_prefix:
+            self.gen_forward_cnt += len(positions) + 1
+        logits = torch.cat([*logits, outputs.logits], dim=1) if logits else outputs.logits
+        loss = None
+        if labels is not None:
+            loss = CrossEntropyLoss()(logits[:, :-1].reshape(-1, logits.size(-1)), labels[:, 1:].reshape(-1))
         return Outputs(loss=loss, inputs_embeds=inputs_embeds, logits=logits)
-
-    def train(self):
-        self.base_causallm.train()
-
-    def eval(self):
-        self.base_causallm.eval()
 
     def generate(
         self,
         input_ids,
-        attention_mask,  # attention_mask is not used
+        attention_mask,
         max_new_tokens=16,
         output_embedding=False,
         synced_gpus=False,
         **kwargs
     ):
-
         self.gen_forward_cnt = 0
-
         assert input_ids.shape[0] == 1, "only support batch_size == 1 now"
-
         tokens = input_ids[0].detach().tolist()
+        positions = (attention_mask.long().cumsum(1) - 1).clamp_min(0)
+        outputs = self.forward(input_ids, attention_mask, None, positions)
+        embeddings = outputs.inputs_embeds
+        start = input_ids.size(1) - outputs.logits.size(1)
+        mask = attention_mask[:, start:]
 
-        labels = input_ids.clone()  # placeholder. not used.
-        outputs = self.forward(
-            input_ids,
-            torch.ones_like(input_ids, device=input_ids.device),
-            labels,
-            torch.arange(
-                0, input_ids.shape[1], dtype=torch.long, device=input_ids.device
-            ).reshape(1, -1),
-        )
-        inputs_embeds = outputs.inputs_embeds
-
-        # get the first token using the current hidden state
-        next_token = torch.argmax(outputs.logits[0, -1]).item()
-        tokens.append(next_token)
-        new_token_embed = self.embedding(
-            torch.tensor(next_token, device=input_ids.device)
-        ).view(1, 1, -1)
-        new_inputs_embeds = torch.cat((inputs_embeds, new_token_embed), dim=1)
-
-        # get other tokens
-        for _ in range(max_new_tokens - 1):
-            outputs = self.base_causallm(inputs_embeds=new_inputs_embeds)
+        def decode():
             self.gen_forward_cnt += 1
-            next_token = torch.argmax(outputs.logits[0, -1]).item()
-            if next_token == self.eos_token_id:
+            return self._decode(
+                self.base_causallm, embeddings[:, start:],
+                attention_mask=mask,
+                position_ids=(mask.long().cumsum(1) - 1).clamp_min(0),
+                use_cache=False,
+            )
+
+        for step in range(max_new_tokens):
+            if step:
+                outputs = decode()
+            token = outputs.logits[:, -1].argmax(-1, keepdim=True)
+            index = token.item()
+            if index == self.eos_token_id:
                 break
-            tokens.append(next_token)
-            new_token_embed = self.embedding(
-                torch.tensor(next_token, device=input_ids.device)
-            ).view(1, 1, -1)
-            new_inputs_embeds = torch.cat((new_inputs_embeds, new_token_embed), dim=1)
+            tokens.append(index)
+            embeddings = torch.cat((embeddings, self.embedding(token)), dim=1)
+            mask = torch.cat((mask, mask.new_ones((1, 1))), dim=1)
 
         if synced_gpus:
-            # in FSDP, the number of forward pass need to be the same across devices
-            while (
-                self.gen_forward_cnt < max_new_tokens + MAX_N_LATENT
-            ):  # leave some room for latent tokens
-                self.gen_forward_cnt += 1
-                _ = self.base_causallm(inputs_embeds=new_inputs_embeds)
+            # FSDP forward counts must match across devices.
+            while self.gen_forward_cnt < max_new_tokens + MAX_N_LATENT:
+                decode()
 
-        if output_embedding:
-            # for analysis purpose
-            return torch.tensor(tokens).view(1, -1), new_inputs_embeds
-
-        else:
-            return torch.tensor(tokens).view(1, -1)
+        result = torch.tensor(tokens).view(1, -1)
+        return (result, embeddings) if output_embedding else result
